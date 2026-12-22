@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN" style="--accent: #007f80;"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#007f80"><meta name="description" content="从高一基础出发，用中文语音、同步旁白与电子流交互动画理解六类有机化学加成反应。"><title>看见加成反应 · 六类机理互动课堂</title><style>:root{--ink:#15313b;--muted:#526b73;--teal:#007f80;--accent:#007f80;--line:#dbe7e9;--paper:#fff;--bg:#f0f6f7;--soft:#e6f4f2;--orange:#a95919;--shadow:0 12px 35px #11364109;font-family:Inter,'Microsoft YaHei','PingFang SC',system-ui,sans-serif;color:var(--ink);background:var(--bg);font-synthesis:none;line-height:1.6}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button,a,select,input{touch-action:manipulation}button{cursor:pointer;color:inherit}button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 16px;font-weight:650;min-height:44px}button:hover{border-color:var(--accent);background:#f4faf9}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d89123;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);border-color:var(--accent);color:white}button.primary:hover{filter:brightness(.94)}button.subtle{background:transparent;border-color:transparent;padding:8px 12px}a{color:#006d75;text-decoration-thickness:1px;text-underline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.35}h1{font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-.04em}h2{font-size:1.55rem}h3{font-size:1.12rem}.topbar{background:#fff;border-bottom:1px solid var(--line);padding:18px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:42px;height:42px;background:#0d7779;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:27px}.brand b{display:block;font-size:1.1rem}.brand small{color:var(--muted);font-size:.85rem}.topactions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.chip{display:inline-flex;border:1px solid var(--line);background:#fff;border-radius:30px;font-size:.82rem;padding:5px 11px;color:var(--muted);align-items:center;gap:6px}.shell{display:grid;grid-template-columns:218px minmax(0,1fr);max-width:1580px;margin:0 auto;min-height:calc(100vh - 90px)}.sidebar{padding:26px 18px;border-right:1px solid var(--line);background:#f7fafb}.sidebar-head{font-size:.85rem;color:var(--muted);padding:0 12px;margin-bottom:14px}.nav{display:grid;gap:7px}.nav button{display:flex;align-items:center;text-align:left;gap:11px;padding:12px 11px;border:1px solid transparent;background:transparent;min-width:0}.nav button:hover{background:#e9f3f3}.nav button.active{background:#fff;border-color:#c5dedf;box-shadow:var(--shadow)}.nav .nav-icon{height:32px;min-width:32px;border-radius:9px;display:grid;place-items:center;font-family:Georgia,serif;background:#e5eeee;font-size:1.05rem}.nav button.active .nav-icon{background:var(--accent);color:white}.nav .nav-label{font-size:.94rem;display:block}.nav .nav-tag{display:block;font-size:.75rem;font-weight:500;color:var(--muted)}.nav-check{color:#0c7e53;margin-left:auto;font-size:1.1rem}.side-note{margin-top:30px;border-top:1px solid var(--line);padding:18px 12px;color:var(--muted);font-size:.85rem}.side-note strong{display:block;color:var(--ink);margin-bottom:8px}.progress-track{height:5px;background:#dfecee;border-radius:8px;overflow:hidden;margin:9px 0}.progress-track i{display:block;height:100%;background:var(--teal);transition:width .3s}.main{min-width:0;padding:28px clamp(18px,3vw,40px) 40px}.chapter-head{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:22px}.eyebrow{display:flex;gap:9px;align-items:center;font-size:.85rem;color:var(--accent);margin-bottom:7px;font-weight:700}.eyebrow span{padding:2px 9px;background:#fff;border:1px solid var(--line);border-radius:6px;color:var(--muted);font-size:.78rem}.goal{color:var(--muted);font-size:1rem;margin-top:8px;max-width:780px}.head-orbit{width:72px;height:72px;border:1px solid #bed7da;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;color:var(--accent);flex-shrink:0;box-shadow:inset 0 0 0 9px #f6fafb}.learning-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(295px,1fr);gap:20px;align-items:start}.stage-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}.stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}.stage-top strong{font-weight:600;color:var(--ink)}.scene{position:relative;background-image:radial-gradient(#c9dfe1 .8px,transparent .8px);background-size:22px 22px;background-color:#fbfdfd}.scene svg{width:100%;display:block;height:auto;aspect-ratio:720/400;overflow:visible}.scene svg text{font-family:'Microsoft YaHei','PingFang SC',system-ui,sans-serif}.scene .atom{fill:#fff;stroke:#b7ced2;stroke-width:2}.scene .atxt{fill:#17343d;font-size:28px;font-weight:650;text-anchor:middle;dominant-baseline:central}.scene .small{font-size:22px;fill:#4a656f}.scene .label{font-size:24px;fill:#1a5662;font-weight:650}.scene .charge{fill:#a9581c;font-size:26px;font-weight:700}.scene [data-target]{cursor:pointer;outline:none}.scene [data-target]:hover .hit,.scene [data-target]:focus .hit{stroke:#d89123;stroke-width:4}.scene [data-target] .hit{stroke:transparent;fill:transparent}.diagram-note{padding:10px 17px 12px;font-size:.88rem;color:var(--muted);min-height:64px;line-height:1.6;background:#fff}.legend{display:flex;gap:13px;flex-wrap:wrap;padding:10px 18px;border-top:1px solid #e8f0f1;background:#fbfdfd;font-size:.8rem;color:var(--muted)}.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{height:4px;width:20px;border-radius:2px;background:#354f58}.legend i.e{background:#008b8d}.legend i.n{background:#b36727}.scrub{padding:13px 18px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;font-size:.84rem;color:var(--muted)}input[type=range]{width:100%;min-height:28px;accent-color:var(--accent)}.controls{display:flex;flex-wrap:wrap;gap:8px;padding:15px 18px;background:#f7fafb;border-top:1px solid var(--line)}.controls .primary{flex:1}.stepstrip{display:flex;gap:5px;padding:16px 0 10px}.stepstrip button{flex:1;min-width:0;padding:8px 3px;font-size:.8rem;border-radius:8px;background:#e3eeef;color:#47646c;min-height:40px}.stepstrip button.current{background:var(--accent);color:white;border-color:var(--accent)}.stepstrip button.done:not(.current){background:#dbefdf;border-color:#b9d7c0;color:#2c5d3a}.equation{padding:13px 15px;background:#e8f2f3;border-radius:10px;font-size:1rem;font-weight:600;text-align:center;overflow-wrap:anywhere;margin-top:5px}.narrator{border:1px solid var(--line);border-radius:18px;background:#fff;padding:22px;box-shadow:var(--shadow)}.speaker-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:12px}.speaker-badge{color:var(--accent);font-weight:700}.speech-status{font-size:.75rem;border-radius:20px;background:#eef4f5;padding:3px 8px}.narrator h2{font-size:1.32rem;margin-bottom:15px}.subtitle-lines{display:grid;gap:10px}.subtitle-lines p{border-left:3px solid #e0eaec;padding:6px 0 6px 12px;font-size:1rem;color:#4a626c;transition:background .2s,color .2s}.subtitle-lines p.current{color:var(--ink);border-color:var(--accent);background:#f0f8f7;border-radius:0 8px 8px 0}.cue{margin-top:18px;background:#fff7e6;border:1px solid #f2dfb9;border-radius:10px;padding:11px 13px;font-size:.9rem;color:#74501b}.understand{margin-top:15px}.understand summary{font-size:.9rem;cursor:pointer;color:#4a626c}.understand p{padding-top:9px;font-size:.9rem;color:var(--muted)}.task-card{margin-top:18px;border-top:1px solid var(--line);padding-top:17px}.task-label{font-size:.82rem;color:var(--accent);margin-bottom:6px;font-weight:700}.task-card h3{font-size:1rem;font-weight:650;margin-bottom:10px}.choices{display:grid;gap:8px}.choices button{text-align:left;font-size:.94rem;padding:11px 12px;line-height:1.5;font-weight:500;display:flex;gap:9px;align-items:flex-start}.choices button .letter{font-size:.78rem;min-width:23px;height:23px;text-align:center;border:1px solid #cbdde1;border-radius:6px;line-height:21px;flex-shrink:0}.choices button.correct{background:#e8f6eb;border-color:#91c4a0;color:#235537}.choices button.incorrect{background:#fff0e9;border-color:#dbb49b;color:#884527}.feedback{font-size:.9rem;margin-top:10px;padding:11px 12px;border-radius:9px;display:none}.feedback.show{display:block;background:#fff2e8;color:#824a22}.feedback.good{background:#e8f6eb;color:#245c37}.nextrow{display:flex;justify-content:space-between;gap:10px;margin-top:18px;align-items:center}.nextrow small{font-size:.8rem;color:var(--muted);line-height:1.5;max-width:60%}.context{margin-top:20px;font-size:.92rem;color:var(--muted);display:flex;gap:12px;background:#eaf1f3;padding:15px 18px;border-radius:12px}.context b{white-space:nowrap;color:#315360}.settings{margin:24px 0 0;border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:#fff}.settings summary{cursor:pointer;font-size:.9rem;font-weight:650;display:list-item}.settings-grid{display:flex;align-items:flex-end;flex-wrap:wrap;gap:14px;padding-top:16px}.settings label{font-size:.85rem;display:flex;gap:7px;align-items:center}.settings label.stack{display:grid;gap:5px;max-width:100%}select{font-size:.9rem;border:1px solid #c8dbde;border-radius:8px;padding:9px 30px 9px 10px;background:#fff;max-width:100%;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='m2 2 5 5 5-5' fill='none' stroke='%23526b73' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}.voice-help{font-size:.84rem;color:var(--muted);margin-top:13px}.bottom-tools{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px;color:var(--muted);font-size:.82rem}.bottom-tools button{font-size:.82rem}.overview{padding:25px;background:#fff;border:1px solid var(--line);border-radius:18px}.overview-intro{max-width:850px;color:var(--muted);margin:12px 0 22px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.94rem}td,th{padding:14px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#edf5f5;font-weight:650;white-space:nowrap}td:first-child{font-weight:700;white-space:nowrap}td button{min-height:36px;padding:3px 9px;font-size:.82rem}.note-box{border-left:4px solid var(--accent);padding:15px 18px;background:#eaf5f3;border-radius:0 10px 10px 0;margin:20px 0}.quiz-wrap{max-width:820px;margin:0 auto}.quiz-progress{color:var(--muted);font-size:.9rem;margin:10px 0}.quiz-card{border:1px solid var(--line);padding:26px;border-radius:17px;background:#fff}.quiz-card h2{font-size:1.25rem;margin:14px 0 20px;line-height:1.65}.quiz-card .choices{gap:12px}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.result-grid>div{background:#edf6f4;padding:20px;border-radius:12px}.result-grid b{font-size:2rem;color:var(--accent);display:block}.review-item{border:1px solid var(--line);padding:16px;border-radius:10px;margin-top:12px;background:#fff}.review-item p{font-size:.92rem;color:var(--muted);margin:8px 0}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.sources{margin-top:25px;padding:17px 20px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:.9rem}.sources summary{cursor:pointer;font-weight:650}.sources ul{padding-left:20px}.sources li{margin:9px 0}.sources p{color:var(--muted);margin-top:12px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#163f49;color:#fff;padding:13px 20px;border-radius:12px;box-shadow:0 8px 30px #0003;z-index:20;font-size:.95rem;max-width:90vw}.hidden{display:none!important}.mobile-note{display:none}.modal{border:1px solid var(--line);border-radius:18px;padding:26px;max-width:540px;width:calc(100% - 32px);box-shadow:0 20px 80px #102e3f33;color:var(--ink)}.modal::backdrop{background:#102b3b66}.modal p{margin:12px 0;color:var(--muted)}.modal .toolbar{justify-content:flex-end}.fullmode .sidebar,.fullmode .topbar,.fullmode .context,.fullmode .sources,.fullmode .bottom-tools{display:none}.fullmode .shell{display:block;max-width:1600px}.fullmode .main{padding:18px}.fullmode .learning-grid{grid-template-columns:minmax(0,1.8fr) minmax(320px,1fr)}.leave-full{position:fixed;right:12px;top:12px;z-index:15;background:#fff;box-shadow:var(--shadow)}.skip{position:absolute;left:10px;top:-100px;z-index:50;background:white;padding:12px}.skip:focus{top:5px}
+@media(min-width:1600px){.scene svg{max-height:500px}}
+@media(max-width:1180px){.shell{grid-template-columns:186px 1fr}.sidebar{padding:20px 10px}.main{padding:22px 20px}.learning-grid{grid-template-columns:minmax(0,1fr)}.narrator{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.narrator>.speaker-title,.narrator>h2,.narrator>.nextrow{grid-column:1/-1}.subtitle-lines{grid-column:1;grid-row:3/6}.cue,.understand,.task-card{grid-column:2}.cue{margin-top:0}.task-card{margin-top:13px}.nextrow{border-top:1px solid var(--line);padding-top:16px}.scene svg{max-height:430px}.head-orbit{display:none}.fullmode .learning-grid{grid-template-columns:1fr}.fullmode .narrator{display:grid}}
+@media(max-width:700px){.topbar{padding:12px 15px;gap:9px}.brandmark{width:34px;height:34px;border-radius:10px}.brand b{font-size:.97rem}.brand small{display:none}.topactions .chip{display:none}.topactions button{font-size:.82rem;padding:6px 10px;min-height:38px}.shell{display:block}.sidebar{padding:12px 14px;border-right:0;border-bottom:1px solid var(--line);background:#fff}.sidebar-head,.side-note{display:none}.nav{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.nav button{flex-shrink:0;padding:7px 10px;min-height:40px;gap:7px;border-color:#dce9eb;border-radius:30px}.nav .nav-icon{font-size:.88rem;min-width:24px;width:24px;height:24px;border-radius:50%}.nav .nav-tag{display:none}.nav .nav-label{font-size:.85rem}.nav button.active{background:#e3f2f0}.nav-check{font-size:.9rem}.main{padding:20px 14px 28px}.chapter-head{margin-bottom:18px}.goal{font-size:.92rem}.learning-grid{gap:16px}.stage-top{padding:11px 14px;font-size:.8rem}.stage-card{border-radius:13px}.scene{background-size:18px 18px}.scene svg{aspect-ratio:720/425}.scene .atxt{font-size:34px}.scene .small{font-size:28px}.scene .label{font-size:30px}.diagram-note{font-size:.88rem;padding:11px 13px;min-height:0}.legend{gap:10px;padding:10px 13px;font-size:.78rem}.scrub{padding:9px 13px;gap:7px}.controls{padding:12px 13px;gap:7px}.controls button{font-size:.9rem;padding:10px 12px}.stepstrip{gap:4px;padding-top:12px}.stepstrip button{font-size:.78rem}.equation{font-size:.9rem;padding:12px}.narrator,.fullmode .narrator{display:block;padding:19px 17px;border-radius:13px}.narrator h2{font-size:1.2rem}.subtitle-lines p{font-size:1rem;padding-top:6px;padding-bottom:6px}.cue{margin-top:16px}.task-card{margin-top:17px}.choices button{font-size:.97rem;padding:12px}.context{display:block;padding:14px;font-size:.9rem}.context b{display:block;margin-bottom:6px}.settings{padding:14px}.settings-grid{gap:14px 18px}.settings label{font-size:.9rem}.settings .stack:first-child{width:100%}.settings select{width:100%}.bottom-tools{align-items:flex-start;font-size:.78rem}.bottom-tools span{max-width:54%}.overview{padding:20px 16px}.tablewrap{margin:0 -9px}table{min-width:700px;font-size:.88rem}.mobile-note{display:block;color:var(--muted);font-size:.85rem;margin-bottom:9px}.quiz-card{padding:20px 16px}.result-grid{gap:10px}.result-grid>div{padding:15px}.sources{font-size:.85rem}.nextrow small{max-width:53%}.fullmode .main{padding:48px 12px 20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media print{.topbar,.sidebar,.settings,.controls,.stepstrip,.scrub,.bottom-tools,.sources,.toolbar,.nextrow,.leave-full{display:none!important}.shell{display:block}.main{padding:0}.overview,.quiz-card,.review-item{box-shadow:none;break-inside:avoid}.learning-grid{display:block}.narrator{margin-top:20px}body{background:white;color:black}.tablewrap{overflow:visible}table{min-width:0;font-size:10pt}td,th{padding:7pt}}
+
+.nextrow>div{flex-shrink:0}.nextrow button{white-space:nowrap}.nextrow small{flex:1}
+
+@media(max-width:360px){.topbar{flex-wrap:wrap}.brand{flex-shrink:0}.brand b{white-space:nowrap}.topactions{margin-left:auto;flex-wrap:nowrap}}
+</style></head><body>
+<a class="skip" href="#main">跳到课堂内容</a>
+<header class="topbar"><div class="brand"><div class="brandmark" aria-hidden="true">◎</div><div><b>看见加成反应</b><small>从电子走向，到新键生成</small></div></div><div class="topactions"><span class="chip" id="globalProgress">已掌握 0 / 6 类</span><button id="compareTop">六类对照</button><button id="projector">投屏模式</button></div></header>
+<div class="shell"><aside class="sidebar"><div class="sidebar-head">学习路线 · 从基础到拓展</div><nav class="nav" id="nav" aria-label="学习路线"><button data-lesson="0" class="active" aria-current="step" style="--accent:#007f80"><span class="nav-icon">◎</span><span><span class="nav-label">先学会看电子</span><span class="nav-tag">准备站 · 高一基础</span></span></button><button data-lesson="1" class="" style="--accent:#007f80"><span class="nav-icon">E</span><span><span class="nav-label">亲电加成</span><span class="nav-tag">第 1 站 · 基础</span></span></button><button data-lesson="2" class="" style="--accent:#5961b4"><span class="nav-icon">Nu</span><span><span class="nav-label">亲核加成</span><span class="nav-tag">第 2 站 · 基础</span></span></button><button data-lesson="3" class="" style="--accent:#b96622"><span class="nav-icon">·</span><span><span class="nav-label">自由基加成</span><span class="nav-tag">第 3 站 · 进阶</span></span></button><button data-lesson="4" class="" style="--accent:#257c5a"><span class="nav-icon">H₂</span><span><span class="nav-label">催化氢化</span><span class="nav-tag">第 4 站 · 进阶</span></span></button><button data-lesson="5" class="" style="--accent:#94609c"><span class="nav-icon">⬡</span><span><span class="nav-label">环加成</span><span class="nav-tag">第 5 站 · 拓展</span></span></button><button data-lesson="6" class="" style="--accent:#467aa1"><span class="nav-icon">M</span><span><span class="nav-label">氧化加成</span><span class="nav-tag">第 6 站 · 拓展</span></span></button><button data-view="overview" class=""><span class="nav-icon">≋</span><span class="nav-label">六类对照</span></button><button data-view="quiz" class=""><span class="nav-icon">✓</span><span class="nav-label">迁移挑战</span></button></nav><div class="side-note"><strong>每次只想三件事</strong>电子从哪里出发？<br>哪条旧键改变？<br>哪条新键形成？<div class="progress-track"><i id="sideProgress" style="width:0%"></i></div><span id="sideProgressLabel">已完成 0 / 30 个片段</span></div></aside>
+<main class="main" id="main" tabindex="-1">
+<div id="lessonView"><div class="chapter-head"><div><div class="eyebrow" id="eyebrow">准备站<span>高一基础</span></div><h1 id="chapterName">先学会看电子</h1><p class="goal" id="goal">会找电子从哪里出发；分清电子对与单电子。</p></div><div class="head-orbit" id="headOrbit" aria-hidden="true">◎</div></div>
+<div class="learning-grid"><section aria-label="反应动画"><div class="stage-card"><div class="stage-top"><strong id="stageLabel">步骤 1 / 3</strong><span id="sceneState">反应前 / 观察</span></div><div class="scene" id="scene"><svg viewBox="0 0 720 410" role="img" aria-labelledby="diagramTitle diagramDesc"><title id="diagramTitle">先学会看电子：双键里，有两种连接</title><desc id="diagramDesc">C=C 中：1 个 σ 键 + 1 个 π 键。图中颜色只是帮助辨认。 可拖动反应进度，也可使用下方选择题完成相同练习。</desc><defs><marker id="pair" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#00898b"></path></marker><marker id="fish" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 11 6" fill="none" stroke="#00898b" stroke-width="2"></path></marker></defs><text x="360" y="56" class="label" text-anchor="middle">保留的连接  +  参与变化的连接</text><line x1="252" y1="193" x2="468" y2="193" stroke="#36535d" stroke-width="4" stroke-linecap="round" opacity="1"></line><g data-target="pi" tabindex="0" role="button" aria-label="π 键"><line x1="252" y1="207" x2="468" y2="207" stroke="#00898b" stroke-width="4" stroke-linecap="round" opacity="1"></line><line class="hit" x1="220" y1="200" x2="500" y2="200" stroke-width="32"></line></g><g data-target="atom" tabindex="0" role="button" aria-label="CH₂ " opacity="1"><circle class="hit" cx="220" cy="200" r="51"></circle><circle class="atom" cx="220" cy="200" r="43" style="stroke:#b7ced2"></circle><text class="atxt" x="220" y="200">CH₂</text></g><g data-target="atom" tabindex="0" role="button" aria-label="CH₂ " opacity="1"><circle class="hit" cx="500" cy="200" r="51"></circle><circle class="atom" cx="500" cy="200" r="43" style="stroke:#b7ced2"></circle><text class="atxt" x="500" y="200">CH₂</text></g><text x="360" y="170" class="label" text-anchor="middle">σ 键</text><text x="360" y="255" class="label" text-anchor="middle">π 键</text><circle cx="355" cy="211" r="4" fill="#00898b"></circle><circle cx="365" cy="211" r="4" fill="#00898b"></circle><text x="360" y="345" class="label" text-anchor="middle">双键 = 1 σ + 1 π</text></svg></div><div class="diagram-note" id="diagramNote">C=C 中：1 个 σ 键 + 1 个 π 键。图中颜色只是帮助辨认。</div><div class="legend"><span><i></i>原有连接</span><span><i class="e"></i>电子 / 正在变化</span><span><i class="n"></i>新键 / 标记</span></div><div class="scrub"><label for="scrub">反应进度</label><input id="scrub" type="range" min="0" max="100" value="0" aria-label="拖动查看反应进度"><output id="scrubValue">0%</output></div><div class="controls"><button class="primary" id="play">播放讲解与动画</button><button id="pause" disabled="">暂停</button><button id="replay" aria-label="重播本步">重播</button></div></div><div id="stepstrip" class="stepstrip" aria-label="本章步骤"><button data-step="0" class="current" aria-label="第 1 步：双键里，有两种连接" aria-current="step">1</button><button data-step="1" class="" aria-label="第 2 步：亲电、亲核：看谁给电子对">2</button><button data-step="2" class="" aria-label="第 3 步：一对电子，还是一个电子？">3</button></div><div id="equation" class="equation">先认电子，再看成键</div></section>
+<section class="narrator" aria-label="同步旁白与理解检查"><div class="speaker-title"><span class="speaker-badge">随堂旁白</span><span id="speechStatus" class="speech-status">点击播放开始</span></div><h2 id="stepTitle">双键里，有两种连接</h2><div id="subtitles" class="subtitle-lines"><p data-line="0">先看两个碳原子。碳碳双键包含一个西格玛键和一个派键。</p><p data-line="1">本课用深色线表示保留的连接，用青色线突出正在参与反应的派键。</p><p data-line="2">加成时，通常是派键参与变化，碳碳之间原有的西格玛键仍然保留。</p></div><p id="cue" class="cue">点一下图中的青色 π 键。</p><details class="understand"><summary>这个词是什么意思？</summary><p id="gloss">σ（西格玛）：沿两核连线形成的键。π（派）：由侧向重叠形成的键。</p></details><div id="task" class="task-card"><div class="task-label">想一想 · 答错也能再试</div><h3>加成以后，两个碳一定完全断开吗？</h3><div class="choices"><button data-answer="0" class=""><span class="letter">A</span><span>是，两条键都断开</span></button><button data-answer="1" class=""><span class="letter">B</span><span>不一定，原有 σ 键通常保留</span></button></div><div id="taskFeedback" class="feedback " role="status"></div></div><div class="nextrow"><small id="nextHint">听完后继续；也可在设置中标记已读。</small><div style="display:flex;gap:7px"><button id="prev" disabled="">上一步</button><button class="primary" id="next" disabled="">下一步</button></div></div></section></div>
+<div class="context"><b id="contextLabel">先认清情境</b><span id="context">不需要先背机理。每次只回答：哪里有电子？它们移向哪里？哪条键改变了？</span></div>
+<details class="settings" id="voiceSettings"><summary>语音与学习设置</summary><div class="settings-grid"><label class="stack">中文声音<select id="voiceSelect" aria-label="中文声音"><option value="">系统中文语音</option><option value="0">Microsoft Huihui - Chinese (Simplified, PRC) · zh-CN</option><option value="1">Microsoft Kangkang - Chinese (Simplified, PRC) · zh-CN</option><option value="2">Microsoft Yaoyao - Chinese (Simplified, PRC) · zh-CN</option><option value="3">Google&nbsp;普通话（中国大陆） · zh-CN</option><option value="4">Google&nbsp;粤語（香港） · zh-HK</option><option value="5">Google 國語（臺灣） · zh-TW</option></select></label><label class="stack">语速<select id="rate"><option value="0.75">慢速 · 0.75×</option><option value="0.9" selected="">舒缓 · 0.9×</option><option value="1">正常 · 1×</option><option value="1.15">稍快 · 1.15×</option></select></label><label><input type="checkbox" id="voiceEnabled" checked="">语音讲解</label><label><input type="checkbox" id="autoNext">讲完自动下一步</label><label><input type="checkbox" id="gate" checked="">听完 / 读完再继续</label><button id="markRead">已读完本步</button></div><p id="voiceHelp" class="voice-help">已检测到中文声音。先点击播放；若听不到，检查设备音量或更换中文声音。部分系统声音需要联网。</p></details>
+</div>
+<section id="overviewView" class="hidden" aria-label="六类机理对照"></section><section id="quizView" class="hidden" aria-label="迁移挑战"></section>
+<details class="sources"><summary>教师说明与内容依据</summary><p>教学建议：先完成准备站与前两类，再学习自由基和氢化，最后把环加成与氧化加成作为拓展。动画共 30 个片段，可分两课使用。检查题不扣分；“已掌握”表示本章已读或已听全部步骤，且本章理解检查均答对，不代表正式测评成绩。</p><p>模型边界：结构与电子流为二维教学示意，不按真实尺寸或时间比例；虚线表示正在变化的连接。环加成的暂停画面不是稳定中间体。金属氢化展示表面简化模型；氧化加成展示 H₂ 与单金属中心的典型路径。机制不因动画能暂停就被拆成多个基元反应。</p><ul>
+<li><a href="https://openstax.org/books/organic-chemistry/pages/7-7-electrophilic-addition-reactions-of-alkenes" target="_blank" rel="noopener">John McMurry / OpenStax · 7.7 烯烃亲电加成</a></li>
+<li><a href="https://openstax.org/books/organic-chemistry/pages/19-4-nucleophilic-addition-reactions-of-aldehydes-and-ketones" target="_blank" rel="noopener">John McMurry / OpenStax · 19.4 羰基亲核加成</a></li>
+<li><a href="https://www.chemguide.co.uk/mechanisms/freerad/alkenehbr.html" target="_blank" rel="noopener">Jim Clark / Chemguide · HBr 的过氧化物效应</a></li>
+<li><a href="https://openstax.org/books/organic-chemistry/pages/8-6-reduction-of-alkenes-hydrogenation" target="_blank" rel="noopener">John McMurry / OpenStax · 8.6 催化氢化</a></li>
+<li><a href="https://openstax.org/books/organic-chemistry/pages/14-4-the-diels-alder-cycloaddition-reaction" target="_blank" rel="noopener">John McMurry / OpenStax · 14.4 Diels–Alder 环加成</a></li>
+<li><a href="https://goldbook.iupac.org/terms/view/O04367" target="_blank" rel="noopener">IUPAC Gold Book · 氧化加成定义</a></li>
+<li><a href="https://www.chm.bris.ac.uk/motm/vaska/vaskajs.htm" target="_blank" rel="noopener">Simon Cotton / University of Bristol · Vaska 配合物</a></li></ul><p>页面文字、图示与交互为自主编写；以上链接用于概念核对和教师扩展阅读。学习进度只存于当前浏览器，不收集学生身份，不上传成绩。语音可用性取决于设备、浏览器与已安装语音；某些系统声音需要网络。</p></details>
+<footer class="bottom-tools"><span>高一基础可起步 · 电脑 / 手机<br>V1.0 · 2026-12-21</span><div><button id="download">下载单文件课堂</button><button id="reset">重置进度</button></div></footer>
+</main></div>
+<button id="leaveFull" class="leave-full hidden">退出投屏</button><div id="toast" class="toast hidden" role="status"></div>
+<dialog id="resetDialog" class="modal"><h2>重新开始这份课堂？</h2><p>这将清除本浏览器中的已读步骤、检查题记录和迁移挑战记录。</p><div class="toolbar"><button id="cancelReset">保留进度</button><button id="confirmReset" class="primary">清除并重来</button></div></dialog>
+<noscript>这份交互课堂需要启用 JavaScript。请在支持脚本的浏览器中打开。</noscript>
+<script data-classroom="">/* Original teaching script and schematic scene definitions. */
+const LESSONS = [
+{id:'start',name:'先学会看电子',tag:'准备站',level:'高一基础',color:'#007f80',icon:'◎',goal:'会找电子从哪里出发；分清电子对与单电子。',equation:'先认电子，再看成键',context:'不需要先背机理。每次只回答：哪里有电子？它们移向哪里？哪条键改变了？',summary:'弯箭头从电子出发。完整箭头表示一对电子；鱼钩箭头表示一个电子。',steps:[
+ {title:'双键里，有两种连接',lines:['先看两个碳原子。碳碳双键包含一个西格玛键和一个派键。','本课用深色线表示保留的连接，用青色线突出正在参与反应的派键。','加成时，通常是派键参与变化，碳碳之间原有的西格玛键仍然保留。'],caption:'C=C 中：1 个 σ 键 + 1 个 π 键。图中颜色只是帮助辨认。',cue:'点一下图中的青色 π 键。',task:{q:'加成以后，两个碳一定完全断开吗？',options:['是，两条键都断开','不一定，原有 σ 键通常保留'],correct:1,why:'对。双键变单键时，减少的是一份 π 成键，两个碳仍由 σ 键相连。',wrong:'把“双键少一条”与“两个碳分开”区别开。看深色线是否仍连接两碳。',target:'pi'},gloss:'σ（西格玛）：沿两核连线形成的键。π（派）：由侧向重叠形成的键。'},
+ {title:'亲电、亲核：看谁给电子对',lines:['亲核试剂能够提供一对电子。它可以带负电，也可以是带孤电子对的中性分子。','亲电试剂能够接受电子对。它可以带正电，也可以只是局部缺电子。','弯箭头从电子对所在的原子或化学键出发，指向电子对将去的位置。箭头不是原子的移动路线。'],caption:'Nu：电子对提供者；E：电子对接受者。δ 表示部分电荷。',cue:'点击“播放讲解”，观察电子对的去向。',gloss:'孤电子对：暂未用于成键的一对电子。δ+ 是部分正电，不等于完整的 +1 电荷。'},
+ {title:'一对电子，还是一个电子？',lines:['实心完整箭头表示两个电子一起重新分配。亲电加成和亲核加成常用它。','只有半边箭头的鱼钩箭头表示一个电子重新分配。自由基机理要用它。','原子旁的圆点表示未成对电子。圆点不是负号。现在已经具备学习机理的工具了。'],caption:'完整箭头：2 e⁻；鱼钩箭头：1 e⁻；·：未成对电子。',cue:'先看箭头，再回答下面的问题。',task:{q:'Br· 旁边的圆点表示什么？',options:['一个未成对电子','一个负电荷','一个氢原子'],correct:0,why:'正确。Br· 是溴自由基；Br⁻ 是溴离子。符号不同，机理也不同。',wrong:'请对照图中圆点与负号：圆点记录的是未成对电子。'},gloss:'本课的电子小点与路径是记账示意，不是电子的真实运动轨迹。'}]},
+{id:'electro',name:'亲电加成',tag:'第 1 站',level:'基础',color:'#007f80',icon:'E',goal:'说清“π 电子与 H 成键，随后 Br⁻ 补上”的原因。',equation:'CH₃–CH=CH₂ + HBr → CH₃–CHBr–CH₃',context:'同样是丙烯和 HBr，条件不同，主要产物可以不同。本站采用无过氧化物的通常离子型条件。',summary:'π 键提供电子对，先与 H 成键形成碳正离子，Br⁻ 再提供电子对形成 C–Br 键。',steps:[
+ {title:'认出双方：电子在哪里？',lines:['丙烯的碳碳双键含有比较容易参与反应的派电子。','溴化氢的溴吸引电子更强，因此氢带部分正电，溴带部分负电。','反应起点是双键的电子对与氢相互作用，不是正电荷把一对电子射向双键。'],caption:'本例：丙烯 + HBr，无过氧化物。',cue:'找到图中的电子来源，点一下它。',task:{q:'第一支电子箭头应该从哪里出发？',options:['HBr 中的 H','丙烯的 π 键','丙烯的 CH₃'],correct:1,why:'正确。箭头从富电子的 π 键出发，指向 H。',wrong:'电子箭头从电子所在的位置出发。找青色 π 键，而不是局部缺电子的氢。',target:'pi'},gloss:'亲电加成按“首先与多重键相互作用的亲电部分”命名；烯烃在这一步实际提供电子对。'},
+ {title:'两支箭头，要一起看',lines:['双键中的一对派电子用来形成新的碳氢键。这里氢连到末端碳。','与此同时，氢溴键中的一对电子归溴，生成溴离子。','末端碳获得氢以后，中间的碳暂时缺少一对成键电子，形成碳正离子。'],caption:'π 电子形成 C–H；H–Br 键电子归 Br。两支完整箭头描述同一步。',cue:'拖动进度条，比较反应前后。',gloss:'碳正离子：此处的碳只有三根 σ 键，带一个正电荷。不是凭空多出一个质子。'},
+ {title:'为什么 H 主要接在末端？',lines:['假设氢接在末端，就留下与两个碳相连的中间碳正离子。','如果氢接在中间，就留下与一个碳相连的末端碳正离子。','本例中，前一条路径更有利，因此主要得到中间碳带正电的结构。这是理解马氏规则的一条因果线。'],caption:'本例主要经过较稳定的二级碳正离子。这里只比较丙烯的两种位置。',cue:'别急着背“氢多加氢”，先比较中间体。',gloss:'一级 / 二级：带正电的碳分别直接连接 1 个 / 2 个碳。更复杂底物还可能发生重排。'},
+ {title:'Br⁻ 补上电子对',lines:['现在中间碳缺电子，溴离子有可提供的孤电子对。','溴离子提供一对电子，与中间碳形成新的碳溴键。','两个碳之间仍有单键，H 和 Br 分别加在原双键的两端。主要产物是 2-溴丙烷，只有一个 Br。'],say:['现在中间碳缺电子，溴离子有可提供的孤电子对。','溴离子提供一对电子，与中间碳形成新的碳溴键。','两个碳之间仍有单键，氢和溴分别加在原双键的两端。主要产物叫二位溴丙烷，分子里只有一个溴原子。'],caption:'主要产物：2-溴丙烷。数字 2 表示位置，不表示有两个 Br。',cue:'看电子箭头的起点：Br⁻ 的孤电子对。',gloss:'本例通过碳正离子。不要把这个中间体推广给所有亲电加成，例如溴的加成可经过桥式溴鎓离子。'},
+ {title:'把因果顺序接起来',lines:['回看：双键提供电子对，先与氢成键；氢溴键断裂产生溴离子。','中间碳正离子形成以后，溴离子再提供电子对，与碳成键。','名称叫亲电加成，但画箭头时，仍然必须从电子来源出发。'],caption:'先形成 C–H，再形成 C–Br；中间有碳正离子。',cue:'完成这道题，检查自己是否理解。',task:{q:'Br⁻ 为什么能在第二步与中间碳成键？',options:['它能提供电子对给缺电子的碳','因为带负电的粒子都只能找氢','因为碳碳 σ 键已经完全断开'],correct:0,why:'对。你已经把“电子对提供者”和“电子对接受者”对应起来了。',wrong:'关注中间体的正电荷，以及 Br⁻ 上可提供的孤电子对。'},gloss:'这里讨论主要路径与主要产物，不把区域选择性说成绝对唯一。'}]},
+{id:'nucleo',name:'亲核加成',tag:'第 2 站',level:'基础',color:'#5961b4',icon:'Nu',goal:'解释亲核试剂为何进攻 C=O 的碳，以及氧为何暂时带负电。',equation:'CH₃–CHO + H₂O ⇌ CH₃–CH(OH)₂',context:'用乙醛的碱催化水合演示。反应可逆，产物叫偕二醇；画出产物不表示所有乙醛都转化完。',summary:'亲核试剂向羰基碳提供电子对，同时 C=O 的 π 电子移向氧；随后发生质子转移。',steps:[
+ {title:'C=O 两端并不一样',lines:['氧比碳更强地吸引成键电子。羰基中的氧带部分负电，碳带部分正电。','氢氧根离子的氧有可提供的孤电子对，是本例的亲核试剂。','它会把电子对提供给羰基碳。先看局部电性，再判断反应位置。'],caption:'C=O 的碳：δ+；氧：δ−。OH⁻ 是本例的电子对提供者。',cue:'点选亲核试剂要进攻的原子。',task:{q:'OH⁻ 首先向 C=O 的哪一端提供电子对？',options:['氧原子','碳原子','两个原子都完全一样'],correct:1,why:'正确。羰基碳局部缺电子，能接受亲核试剂的电子对。',wrong:'氧把成键电子拉向自己，另一端的碳就显得缺电子。',target:'carbon'},gloss:'羰基：C=O。亲核试剂不一定带负电，中性水分子也能在适当条件下充当亲核试剂。'},
+ {title:'新键形成，π 电子同时移开',lines:['氢氧根的氧提供一对电子，与羰基碳形成新的碳氧键。','同时，原来碳氧双键中的派电子对移向原来的氧。','这样碳不会同时保留五份成键。我们得到带负电的四面体中间体。'],caption:'OH⁻ 的孤电子对形成新 C–O；原 C=O 的 π 电子对移到原来的 O。',cue:'两支箭头属于同一步，不能遗漏第二支。',gloss:'平面式画法只表示连接关系。羰基碳由近似平面三角形变为四面体排列。'},
+ {title:'暂时带负电的是哪一个氧？',lines:['观察新加入的羟基，它的氧现在有两根键，因此为中性。','原来羰基上的氧多得到了一对派电子，现在带负电。','不要因为看见两个氧就混在一起：颜色描边帮助你追踪它们的来源。'],caption:'负电荷位于原羰基氧上；新加入的 OH 已成中性基团。',cue:'找原来的羰基氧，点一下它。',task:{q:'哪一处最能说明 C=O 的 π 电子去了哪里？',options:['原羰基氧上的负号','甲基中的 3 个氢','新加入 OH 的 H'],correct:0,why:'对。原羰基氧带负电，记录了那对 π 电子的去向。',wrong:'追踪电子账目：那对 π 电子被分配给了原羰基氧。',target:'oxygen'},gloss:'“四面体中间体”指中心碳附近的排列，不表示整分子一定是规则四面体。'},
+ {title:'从水中接一个 H，催化剂再生',lines:['带负电的氧用一对电子与水中的一个氢成键。','水的那根氧氢键电子同时留给水的氧，于是重新生成氢氧根。','得到的偕二醇有两个羟基连在同一个碳上。氢氧根被再生，所以它是催化剂。'],caption:'得到 CH₃–CH(OH)₂，并再生 OH⁻。两个 OH 连在同一个碳上。',cue:'拖动进度条，看水中的 H 去哪里。',gloss:'碱催化水合的净变化：乙醛 + 水 ⇌ 偕二醇。真实平衡比例取决于底物和条件。'},
+ {title:'和亲电加成比一比',lines:['亲电加成示例中，烯烃先把派电子对提供给氢。','本例中，亲核试剂先把电子对提供给羰基碳，羰基的派电子同时移向氧。','两类反应都按电子对重新分配，但参与反应的起点和对象不同。'],caption:'看反应中心：富电子 C=C 与缺电子的羰基碳，不能一概而论。',cue:'试着解释，不只认名字。',task:{q:'为什么进攻发生时，C=O 必须同时变为单键？',options:['让碳在形成新键时避免超过八隅体','因为氧原子要离开分子','因为一定要生成自由基'],correct:0,why:'正确。形成新 C–O 键时，原来的 π 电子对移向氧，中心碳保持合理价态。',wrong:'请数中心碳的成键份数：新键加入时，原双键的一份成键必须调整。'},gloss:'这里只演示一种亲核加成路径。不同亲核试剂和酸碱条件，会影响后续步骤。'}]},
+{id:'radical',name:'自由基加成',tag:'第 3 站',level:'进阶',color:'#b96622',icon:'·',goal:'用单电子说明“引发—传播—终止”，解释 HBr 的反马氏方向。',equation:'CH₃–CH=CH₂ + HBr → CH₃–CH₂–CH₂Br',context:'限定为 HBr 在过氧化物引发下的经典链反应。不能把这条“过氧化物效应”直接套用到 HCl 或 HI。',summary:'过氧化物产生自由基，生成 Br·；Br· 加成后产生碳自由基，碳自由基取 H 并再生 Br·。',steps:[
+ {title:'引发：先造出未成对电子',lines:['过氧化物中有一根氧氧键。在适当引发条件下，这根键可以均裂。','均裂表示原来的一对成键电子分开，两边各得一个。','所以这里用两支鱼钩箭头，得到两个带未成对电子的自由基。'],caption:'RO–OR → 2 RO·。鱼钩箭头：每支代表 1 个电子。',cue:'观察：每一边各分到几个电子？',gloss:'R 代表一个有机基团。过氧化物是引发剂，启动链反应时会被消耗。'},
+ {title:'引发：把“接力棒”交给 Br·',lines:['烷氧自由基从溴化氢中取得一个氢原子。','自由基自己的一个电子与氢溴键的一个电子共同形成新的氧氢键。','氢溴键的另一个电子留在溴上，于是产生溴自由基。下一步由它进攻双键。'],caption:'RO· + H–Br → ROH + Br·。单电子记账；不生成 Br⁻。',cue:'留意圆点，不要把它读成负号。',gloss:'“取氢原子”包含一个质子和一个电子，不同于仅转移 H⁺。'},
+ {title:'传播一：Br· 先加入双键',lines:['溴自由基先与末端碳结合。溴的一个电子与派键中的一个电子配对，形成碳溴键。','派键中的另一个电子留在中间碳，生成新的碳自由基。','本例主要形成二级碳自由基，因此溴主要接在末端。方向来自这条路径，而不是把规则倒背。'],caption:'Br· 接末端，未成对电子留在中间碳。这里没有碳正离子。',cue:'拖动进度条追踪圆点的位置。',gloss:'每一支鱼钩表示一个电子；两支汇向新键的鱼钩合计提供成键的一对电子。'},
+ {title:'传播二：取 H，并再生 Br·',lines:['中间碳自由基从另一分子溴化氢中取得一个氢原子，形成碳氢键。','氢溴键的另一个电子留给溴，又得到一个溴自由基。','产物是一位溴丙烷。新生成的溴自由基还能继续与另一分子丙烯反应，接力没有结束。'],caption:'CH₃–C·H–CH₂Br + HBr → CH₃–CH₂–CH₂Br + Br·',cue:'哪一个粒子被再生，可以继续下一轮？',task:{q:'为什么一次引发可以带动许多次加成？',options:['因为传播步骤再生 Br·','因为过氧化物从不消耗','因为 HBr 会无限增加'],correct:0,why:'正确。链传播反复生成新的活性自由基，直到发生终止等过程。',wrong:'看传播第二步的产物：除了有机产物，还产生了能继续进攻双键的粒子。',target:'radical'},gloss:'自由基链不是永动机。原料持续消耗，活性自由基也可能碰撞终止。'},
+ {title:'终止：两个圆点配成一对',lines:['两个自由基相遇时，两个未成对电子可以配对形成一个新键。','例如两个溴自由基结合，得到一个溴分子。','这一步没有再生新的自由基，因此这两条活性链在这里终止。'],caption:'终止示例：Br· + ·Br → Br₂。也可能发生其他自由基组合。',cue:'点击播放，看两个圆点变为成键电子。',gloss:'链终止是活性自由基数目减少；并不表示整个反应体系瞬间全部停止。'},
+ {title:'同样的原料，为何产物位置不同？',lines:['通常离子型条件下，先与氢成键，主要经过二级碳正离子，得到二位溴丙烷。','过氧化物引发下，溴自由基先加入，主要经过二级碳自由基，得到一位溴丙烷。','经典过氧化物效应适用于这里的溴化氢，不能简单推广给氯化氢和碘化氢。'],caption:'先到的粒子不同，中间体不同，主要产物位置就可以不同。',cue:'先判断条件，再判断机理。',task:{q:'丙烯 + HBr，加入过氧化物引发时，主要走哪条路径？',options:['先生成碳正离子，得到 2-溴丙烷','先 Br· 加成，再取 H，得到 1-溴丙烷','两种条件的每一个步骤都相同'],correct:1,why:'正确。你把“条件—中间体—主要产物”的因果链连起来了。',wrong:'过氧化物产生的是自由基。先找带圆点的中间体，再判断溴的位置。'},gloss:'自由基加成的链增长思想也用于某些聚合物制造；这不意味着制塑料也使用本例的 HBr 配方。'}]},
+{id:'hydrogen',name:'催化氢化',tag:'第 4 站',level:'进阶',color:'#257c5a',icon:'H₂',goal:'说明金属表面如何帮助 H₂ 和 C=C 反应，以及同面加成的来源。',equation:'CH₂=CH₂ + H₂ → CH₃–CH₃（Ni / Pd / Pt）',context:'联系食品工业：油脂氢化可减少脂肪酸链上的双键、改变性质。部分氢化还可能伴随顺反异构化，不能理解为只加氢、没有其他变化。',summary:'H₂ 与烯烃在金属表面被活化，氢逐步转移给双键两端，产物离开，表面可再次参与反应。',steps:[
+ {title:'先到金属表面集合',lines:['本课用乙烯和氢气说明固体金属表面的催化氢化。','催化剂提供另一条较容易的反应路径。它不是在方程式里随便加的一个标签。','把金属表面想成反应工作台：氢气和烯烃要先到这张工作台上。'],caption:'示意：固体 Ni / Pd / Pt 表面；这里选讲多相催化氢化。',cue:'点击图中的金属表面，观察反应位置。',task:{q:'这一类示例的主要反应场所在哪里？',options:['固体金属表面','远离催化剂的任意位置','金属原子核内部'],correct:0,why:'正确。表面吸附与活化是本示例机理的关键。',wrong:'观察灰色工作台：本例依赖金属表面对氢气和烯烃的作用。',target:'metal'},gloss:'吸附：粒子停留并结合在表面。不同于液体“吸收”进材料内部。'},
+ {title:'H–H 被活化，烯烃也吸附',lines:['氢分子在金属表面吸附，氢氢键解离，形成表面结合的氢。','烯烃通过派键与表面相互作用。现在双方靠近，原有的键也被活化。','图上的表面氢不是溶液中自由漂浮的氢自由基，不要把它套成上一站的链机理。'],caption:'H₂ 解离吸附；烯烃通过 π 键吸附。虚线表示表面相互作用。',cue:'拖动进度条，观察粒子靠近表面。',gloss:'这是表面机理的简化模型，省略实际晶面、吸附位点和详细金属—碳中间体。'},
+ {title:'两个氢从同一侧转移',lines:['表面氢逐步转移到原双键的两个碳上，形成两根新的碳氢键。','两个氢都来自同一金属表面，因此通常表现为同面加成。','双键变为单键，原来的碳碳西格玛键继续保留。氢的转移不要求在同一瞬间完成。'],caption:'同面加成：从双键的同一面加入。动画按先后展示两次氢转移。',cue:'留意两个氢都从图的下方接近碳。',gloss:'乙烯本身不能显示立体异构结果，但能展示来源于同一表面的方向关系。'},
+ {title:'产物离开，表面继续工作',lines:['饱和产物乙烷离开表面，催化位点可以用于下一轮反应。','催化剂在催化循环中被再生，不能把它画成每生成一个产物就永久消耗一份。','油脂工业中可以利用双键氢化改变性质，但真实工艺还要控制选择性和异构化。'],caption:'催化剂循环再用；本例说明表面路线，不代表所有氢化都在固体表面进行。',cue:'用一个原因解释“同面”。',task:{q:'为什么本例通常是同面加成？',options:['两个氢来自同一金属表面','因为所有加成反应都是同面','因为两个氢各带一个正电荷'],correct:0,why:'对。空间关系来自反应发生的位置，而不只是背一个词。',wrong:'想象烯烃贴在工作台上：两个氢都从工作台这一面交给烯烃。'},gloss:'也有均相催化氢化，其循环可能包含氧化加成；它与本页表面示意不能直接等同。'}]},
+{id:'cyclo',name:'环加成',tag:'第 5 站',level:'拓展',color:'#94609c',icon:'⬡',goal:'看懂 [4+2] 如何形成六元环，并知道箭头表示协同变化。',equation:'1,3-丁二烯 + 乙烯 → 环己烯（形式示例）',context:'用最简单的骨架说明 Diels–Alder [4+2] 环加成。乙烯反应性较低；此处是电子计数模型，不是课堂实验操作方案。',summary:'二烯提供 4 个 π 电子，烯烃提供 2 个 π 电子，在一个协同过程里形成两根新 σ 键并留下一个 π 键。',steps:[
+ {title:'4 + 2，先数对对象',lines:['左边是共轭二烯，四个碳连成双键、单键、双键。两个派键共提供四个派电子。','右边烯烃的一个派键提供两个派电子。','这里的四加二描述参与的电子数，也对应本例两部分参与成环的碳原子数，不是四个分子加两个分子。'],caption:'左边 4 个参与碳 / 4 π 电子；右边 2 个参与碳 / 2 π 电子。',cue:'观察两段骨架，数一数参与成环的碳。',gloss:'共轭二烯：C=C–C=C。要采取能使两端靠近的 s-cis 构象；图中已摆好。'},
+ {title:'摆到位，三对电子一起重排',lines:['二烯的两端与烯烃的两端靠近，形成适合成环的排列。','三对派电子沿环形路线重新分配：两处形成新的碳碳单键，另一处形成新的双键。','三支完整箭头表示同一个协同步骤，不是三个依次存在的中间体。'],caption:'三支箭头同时启动。暂停画面是过程切片，不代表可分离中间体。',cue:'拖动进度条：两根新键要一起出现。',gloss:'协同：没有隔开的稳定中间体。成键进展可以不完全同步；本课用同步动画突出“一步”。'},
+ {title:'得到六元环，仍有一个双键',lines:['两个原来的分子连接成一个六元环。','总共三份派成键重新分配，得到两根新的西格玛键和一份新的派成键。','所以本例得到的是环己烯，不是所有键都变成单键的环己烷。'],caption:'3 个 π 键的电子重新分配 → 2 个新 σ 键 + 1 个 π 键。',cue:'点一下产物中留下的双键。',task:{q:'本例产物为什么还保留一个双键？',options:['三对 π 电子中，一对形成新的 π 键','因为反应只完成了一半','因为环状物都必须含双键'],correct:0,why:'正确。电子对的重新分配决定了产物中保留一份 π 成键。',wrong:'对照三支箭头：有两对用于连接两个分子，另一对用于环内的新双键。',target:'pi'},gloss:'Diels–Alder 是环加成的一种。不能据此认为所有环加成都遵循相同路径。'}]},
+{id:'oxidative',name:'氧化加成',tag:'第 6 站',level:'拓展',color:'#467aa1',icon:'M',goal:'知道这里被“氧化”的是金属中心；不用氧气也能发生氧化加成。',equation:'Ir(I) 配合物 + H₂ → Ir(III) 二氢化物',context:'标准金属有机化学用法：以 H₂ 加到 Vaska 配合物的一个 Ir 中心为例。外围配体用 L 简写，仅展示核心键变化。',summary:'原 H–H 键断开，形成两根 Ir–H 键；金属形式氧化态由 +1 升到 +3，配位数由 4 增至 6。',steps:[
+ {title:'主角换了：这次看金属',lines:['前面主要盯着有机分子的双键。这一站把视线移到金属中心。','这里选用含铱的配合物。周围四个配体先用字母艾尔简写；配体就是与金属相连的原子或基团。','反应前铱的形式氧化态是正一，氢分子中的氢是零。氧化态是形式记账，不是测到的真实电荷。'],caption:'L₄Ir(I) 为教学简写；真实配体：Cl、CO、2 个 PPh₃。',cue:'看中心金属，而不是寻找氧原子。',gloss:'真实例子：[IrCl(CO)(PPh₃)₂]。L 只是图中的配体占位符，不表示它们完全相同。'},
+ {title:'H₂ 靠近，金属帮助活化 H–H',lines:['氢分子靠近金属，氢氢键的电子与金属轨道相互作用。','金属也可以把电子密度反馈到会削弱氢氢键的轨道，让这根键更容易断开。','本课选讲氢气的协同型路径。图中虚线表示正在变化的连接，不是自由氢原子在溶液中接力。'],caption:'入门只记：金属与 H–H 相互作用，旧键变弱，两根 M–H 键形成。',cue:'观察氢分子靠近中心金属。',gloss:'更深层描述涉及 σ 给电子与 σ* 反馈。此处不要求背轨道名称；也不把所有氧化加成都说成协同型。'},
+ {title:'一根旧键，换成两根金属—氢键',lines:['氢氢键断开以后，两个氢都与同一个铱中心成键。','按形式氧化态记账，这两个氢各按负一计，因此铱从正一升到正三。','金属被形式氧化，并新增两个配位连接。这就是此例中氧化加成的名字来源；反应里根本没有用氧气。'],caption:'H–H 断开；2 根 Ir–H 形成；Ir：+1 → +3；配位数：4 → 6。',cue:'拖动进度条，同步观察键与计数变化。',gloss:'产物上的 H⁻ 标签是氢化物配体的形式记账，不表示体系里漂浮着两个游离 H⁻。'},
+ {title:'别和“烯烃被氧化”混淆',lines:['这里的氧化加成指金属中心氧化态升高，同时增加与新基团的连接。','烯烃被温和氧化成邻二醇，属于烯烃氧化或双羟化，不能直接用本例的金属氧化加成模型来解释。','此外，这六个名称并非完全互斥的分类。某些均相催化氢化循环，就包含氧化加成这一个步骤。'],caption:'“氧化”不等于“必须加氧”。这些名称的分类角度也不完全相同。',cue:'最后用金属的变化来判断。',task:{q:'在本例中，称为“氧化加成”的关键证据是什么？',options:['一定生成了 C–O 键','金属氧化态升高，并形成两个新金属—氢连接','一定消耗了 O₂'],correct:1,why:'正确。你已区分“有机物被氧化”和“金属中心的氧化加成”。',wrong:'请看金属上的记账：Ir 从 +1 变为 +3，同时新增两根 Ir–H 键。'},gloss:'本例是单金属中心的常见两电子氧化加成；不同底物还可能涉及离子型或自由基型步骤。'}]}
+];
+
+// Speech expands positional locants for clearer pronunciation.
+
+const FINAL_QUIZ = [
+ {q:'箭头判断：一对电子从烯烃 π 键移向 HBr 的 H，随后生成碳正离子。最符合哪条路径？',options:['亲核加成','亲电加成','环加成'],answer:1,why:'烯烃的 π 电子对与亲电的 H 成键，出现碳正离子是本例的关键。',lesson:'electro'},
+ {q:'乙醛被 OH⁻ 进攻时，除了形成新 C–O 键，还必须同时发生什么？',options:['C=O 的 π 电子移向原来的 O','碳碳 σ 键完全断裂','产生游离氧原子'],answer:0,why:'这保证中心碳在形成新键时不过度成键，原羰基氧暂时带负电。',lesson:'nucleo'},
+ {q:'丙烯和 HBr 在过氧化物引发下反应，中间体更应画哪个符号？',options:['只画 +，因为都是碳正离子','画 ·，表示未成对电子','不需要中间体'],answer:1,why:'此条件下的主要路径是自由基链，Br· 加成后形成碳自由基。',lesson:'radical'},
+ {q:'固体金属催化加氢通常表现同面加成，最直接的原因是什么？',options:['所有含 H 的反应都同面','两个氢都从同一金属表面转移','每个氢都带完整正电荷'],answer:1,why:'同面来自表面的空间关系，而不是氢元素的名字。',lesson:'hydrogen'},
+ {q:'Diels–Alder 的三支弯箭头应怎样理解？',options:['依次经过三个可分离中间体','一个协同步骤中电子循环重排','三个独立反应互不相关'],answer:1,why:'本例没有隔开的稳定中间体；三对 π 电子在同一个成环过程中重排。',lesson:'cyclo'},
+ {q:'Ir(I) 与 H₂ 形成 Ir(III) 二氢化物，没有氧气，能叫氧化加成吗？',options:['能，因为金属形式氧化态升高并增加连接','不能，必须有氧原子','不能，必须有 C=C'],answer:0,why:'“氧化”指形式氧化态升高；并不要求氧元素出现。',lesson:'oxidative'},
+ {q:'有人说“催化氢化和氧化加成绝不能出现在同一个反应过程中”，你会怎样判断？',options:['正确，这六类完全互斥','不正确，某些均相氢化循环包含氧化加成步骤'],answer:1,why:'这些名称的分类角度不同：一个描述整体转化及催化条件，一个可以描述催化循环中的基元步骤。',lesson:'oxidative'}
+];
+</script><script data-classroom="">const C={ink:'#36535d',e:'#00898b',new:'#b46a27',muted:'#79949b',purple:'#7160ad'};
+const lerp=(a,b,t)=>a+(b-a)*t;
+const clamp=x=>Math.max(0,Math.min(1,x));
+const phase=(t,a=0,b=1)=>clamp((t-a)/(b-a));
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+function textSVG(x,y,s,cls='small',anchor='middle',color=''){return `<text x="${x}" y="${y}" class="${cls}" text-anchor="${anchor}"${color?` style="fill:${color}"`:''}>${esc(s)}</text>`}
+function bond(x1,y1,x2,y2,{color=C.ink,width=4,opacity=1,dash=false}={}){const length=Math.hypot(x2-x1,y2-y1);if(length>80){const dx=(x2-x1)/length*32,dy=(y2-y1)/length*32;x1+=dx;y1+=dy;x2-=dx;y2-=dy;}return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}" stroke-linecap="round" opacity="${opacity}"${dash?' stroke-dasharray="7 7"':''}/>`}
+function doubleBond(x1,y1,x2,y2,pi=1,target='pi'){
+ const len=Math.hypot(x2-x1,y2-y1),dx=-(y2-y1)/len*7,dy=(x2-x1)/len*7;
+ return bond(x1-dx,y1-dy,x2-dx,y2-dy)+`<g data-target="${target}" tabindex="0" role="button" aria-label="π 键">${bond(x1+dx,y1+dy,x2+dx,y2+dy,{color:C.e,opacity:pi})}<line class="hit" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke-width="32"/></g>`;
+}
+function atom(x,y,label,{color='#b7ced2',charge='',dot=false,r=31,target='atom',opacity=1}={}){
+ return `<g data-target="${target}" tabindex="0" role="button" aria-label="${esc(label+' '+charge+(dot?' 未成对电子':''))}" opacity="${opacity}"><circle class="hit" cx="${x}" cy="${y}" r="${r+8}"/><circle class="atom" cx="${x}" cy="${y}" r="${r}" style="stroke:${color}"/><text class="atxt" x="${x}" y="${y}">${esc(label)}</text>${charge?textSVG(x+r-1,y-r+2,charge,'charge'):''}${dot?`<circle cx="${x+r-3}" cy="${y-r+1}" r="6" fill="${C.new}"/>`:''}</g>`;
+}
+function pair(x,y,color=C.e){return `<circle cx="${x-5}" cy="${y}" r="4" fill="${color}"/><circle cx="${x+5}" cy="${y}" r="4" fill="${color}"/>`}
+function arrow(path,t,{fish=false,color=C.e,always=false}={}){
+ const opacity=always?1:Math.min(1,phase(t,0,.15),1-phase(t,.82,1));
+ if(opacity<=0)return '';
+ const coords=path.match(/-?\d+(?:\.\d+)?/g)?.map(Number);
+ const dots=coords?.length===6?[0,...(!fish?[.035]:[])].map(offset=>{const u=(t*2.7+offset)%1,v=1-u,x=v*v*coords[0]+2*v*u*coords[2]+u*u*coords[4],y=v*v*coords[1]+2*v*u*coords[3]+u*u*coords[5];return `<circle cx="${x}" cy="${y}" r="${fish?4.5:3.5}" fill="${color}"/>`;}).join(''):'';
+ return `<g opacity="${opacity}"><path d="${path}" fill="none" stroke="${color}" stroke-width="3.4" marker-end="url(#${fish?'fish':'pair'})"/>${dots}</g>`;
+}
+function panelLabel(x,y,label){return `<rect x="${x-100}" y="${y-26}" width="200" height="38" rx="10" fill="#edf5f5"/>${textSVG(x,y,label,'label')}`}
+function basePropene({pi=1,h=false,br=false,plus=false,dot=false,radicalProduct=false}={}){
+ let out=bond(180,220,330,220)+doubleBond(330,220,480,220,pi);
+ if(h)out+=bond(480,220,570,290,{color:C.new})+atom(570,290,'H',{color:C.new,r:25,target:'hydrogen'});
+ if(br)out+=bond(radicalProduct?480:330,220,radicalProduct?585:330,radicalProduct?280:95,{color:C.new})+atom(radicalProduct?585:330,radicalProduct?280:95,'Br',{color:C.new,target:'bromine'});
+ if(radicalProduct && h)out='';
+ out+=atom(180,220,'CH₃',{r:38,target:'methyl'})+atom(330,220,'CH',{charge:plus?'+':'',dot,r:33,target:'carbon'})+atom(480,220,'CH₂',{r:38,target:'terminal'});
+ return out;
+}
+function introScene(i,t){
+ if(i===0)return textSVG(360,56,'保留的连接  +  参与变化的连接','label')+doubleBond(220,200,500,200)+atom(220,200,'CH₂',{r:43})+atom(500,200,'CH₂',{r:43})+textSVG(360,170,'σ 键','label')+textSVG(360,255,'π 键','label')+pair(360,211)+arrow('M 360 219 Q 440 315 525 265',t)+textSVG(360,345,'双键 = 1 σ + 1 π','label');
+ if(i===1)return atom(180,205,'Nu',{r:46,color:C.e,target:'donor'})+pair(244,205)+atom(530,205,'E',{r:46,color:C.new,target:'acceptor'})+arrow('M 245 202 Q 365 75 489 184',t,{always:true})+textSVG(180,300,'提供电子对','label')+textSVG(530,300,'接受电子对','label')+textSVG(360,65,'电子箭头从“有电子处”出发','label')+(t>.8?bond(230,205,480,205,{color:C.new}):'');
+ return panelLabel(205,65,'完整箭头 · 2 e⁻')+panelLabel(530,65,'鱼钩箭头 · 1 e⁻')+arrow('M 100 180 Q 200 105 300 180',t,{always:true})+arrow('M 425 180 Q 525 105 625 180',t,{fish:true,always:true})+pair(130,205)+`<circle cx="455" cy="205" r="5" fill="${C.e}"/>`+atom(205,280,'Br',{r:35,charge:'−',target:'bromide'})+atom(530,280,'Br',{r:35,dot:true,target:'radical'})+textSVG(205,354,'溴离子','label')+textSVG(530,354,'溴自由基','label');
+}
+function electroScene(i,t){
+ if(i===0)return basePropene()+bond(500,90,625,90)+atom(500,90,'H',{r:26,charge:'δ+',target:'hydrogen'})+atom(625,90,'Br',{r:31,charge:'δ−',target:'bromine'})+pair(405,228)+textSVG(360,355,'先找到电子对的来源','label');
+ if(i===1){
+ const p=phase(t,.25,.85),hx=lerp(500,570,p),hy=lerp(90,290,p);
+ return basePropene({pi:1-p,plus:p>.65})+bond(hx,hy,625,90,{opacity:1-p})+bond(480,220,hx,hy,{color:C.new,opacity:p})+atom(hx,hy,'H',{r:25,color:C.new,target:'hydrogen'})+atom(625,90,'Br',{r:31,charge:p>.65?'−':'δ−',target:'bromine'})+arrow(`M 410 211 Q 450 80 ${hx-20} ${hy-10}`,t)+arrow(`M ${(hx+625)/2} ${(hy+90)/2} Q 675 55 645 62`,t)+textSVG(360,360,p>.65?'形成碳正离子 + Br⁻':'两支箭头属于同一步','label');
+ }
+ if(i===2)return basePropene({pi:0,h:true,plus:true})+atom(625,90,'Br',{charge:'−',target:'bromide'})+textSVG(330,105,'2 个碳邻居','label')+bond(330,120,330,166,{color:C.new,dash:true})+textSVG(360,355,'若 H 接中间：留下末端 C⁺，较不利','small');
+ if(i===3){const p=phase(t,.2,.85),x=lerp(625,330,p);return basePropene({pi:0,h:true,plus:p<.8})+bond(330,220,x,95,{color:C.new,opacity:p})+atom(x,95,'Br',{charge:p<.8?'−':'',target:'bromide',color:C.new})+pair(x-44,96)+arrow(`M ${x-44} 96 Q 240 60 310 187`,t)+textSVG(360,360,p>.8?'2-溴丙烷：中间碳连接 Br':'Br⁻ 提供孤电子对','label');}
+ return basePropene({pi:0,h:true,br:true})+textSVG(360,355,'CH₃–CHBr–CH₃','label');
+}
+function carbonyl({pi=1,oxcharge='',oxH=false,nu=false,nuX=480,nuCharge='',water=false,waterH=560,waterCharge=''}={}){
+ let s=bond(160,220,330,220)+bond(330,220,330,330)+doubleBond(330,220,330,95,pi);
+ if(nu)s+=bond(330,220,nuX,220,{color:C.new})+atom(nuX,220,'OH',{charge:nuCharge,color:C.new,r:34,target:'nucleophile'});
+ if(oxH)s+=bond(330,95,420,95,{color:C.new})+atom(420,95,'H',{r:23,color:C.new});
+ s+=atom(160,220,'CH₃',{r:38})+atom(330,220,'C',{target:'carbon'})+atom(330,330,'H',{r:25})+atom(330,95,'O',{color:'#a66b6b',charge:oxcharge,target:'oxygen'});
+ if(water){s+=bond(waterH,70,610,105)+bond(610,105,665,145)+atom(waterH,70,'H',{r:23})+atom(610,105,'O',{r:28,charge:waterCharge})+atom(665,145,'H',{r:23});}
+ return s;
+}
+function nucleoScene(i,t){
+ if(i===0)return carbonyl({oxcharge:'δ−'})+textSVG(365,193,'δ+','charge')+atom(565,220,'OH',{charge:'−',r:35,target:'nucleophile',color:C.purple})+pair(520,220)+textSVG(360,385,'乙醛中的 C=O 是有极性的双键','small');
+ if(i===1){const p=phase(t,.2,.85),x=lerp(565,480,p);return carbonyl({pi:1-p,oxcharge:p>.7?'−':'δ−'})+bond(330,220,x,220,{opacity:p,color:C.new})+atom(x,220,'OH',{charge:p<.7?'−':'',r:35,target:'nucleophile',color:C.new})+pair(x-44,220)+arrow(`M ${x-44} 220 Q 410 135 365 205`,t)+arrow('M 338 155 Q 410 145 358 93',t)+textSVG(360,385,'碳形成新键时，原 π 电子同时移向 O','small');}
+ if(i===2)return carbonyl({pi:0,oxcharge:'−',nu:true})+textSVG(515,298,'新加入的 OH','small')+textSVG(180,81,'原羰基氧','small')+pair(330,48)+textSVG(360,385,'连接关系示意：中心碳周围为四面体','small');
+ if(i===3){const p=phase(t,.2,.85),hx=lerp(560,420,p),hy=lerp(70,95,p);
+ return carbonyl({pi:0,oxcharge:p<.7?'−':'',nu:true})+bond(hx,hy,610,105,{opacity:1-p})+bond(330,95,hx,hy,{color:C.new,opacity:p})+bond(610,105,665,145)+atom(hx,hy,'H',{r:23,color:C.new})+atom(610,105,'O',{r:29,charge:p>.7?'−':''})+atom(665,145,'H',{r:23})+arrow(`M 346 64 Q 420 5 ${hx-18} ${hy-8}`,t)+arrow(`M ${(hx+610)/2} ${(hy+105)/2} Q 609 35 620 72`,t)+textSVG(360,385,p>.7?'偕二醇 + 再生的 OH⁻':'从水中接受 H；水的 O–H 电子归 O','small');}
+ return carbonyl({pi:0,oxH:true,nu:true})+textSVG(360,385,'CH₃–CH(OH)₂：两个 OH 连在同一个碳上','small');
+}
+function radicalScene(i,t){
+ if(i===0){const p=phase(t,.2,.85),x1=lerp(260,220,p),x2=lerp(460,500,p);return bond(x1,210,x2,210,{opacity:1-p})+atom(x1,210,'RO',{r:38,dot:p>.75,target:'radical'})+atom(x2,210,'OR',{r:38,dot:p>.75,target:'radical'})+arrow('M 358 210 Q 300 105 254 169',t,{fish:true})+arrow('M 362 210 Q 420 105 466 169',t,{fish:true})+textSVG(360,70,'引发：O–O 均裂','label')+textSVG(360,345,'原来的一对电子，两边各得一个','label');}
+ if(i===1){const p=phase(t,.2,.85),hx=lerp(390,290,p);return bond(hx,210,550,210,{opacity:1-p})+bond(200,210,hx,210,{opacity:p,color:C.new})+atom(200,210,'RO',{r:38,dot:p<.65,target:'radical'})+atom(hx,210,'H',{r:25,color:C.new})+atom(550,210,'Br',{dot:p>.7,target:'radical'})+arrow('M 233 181 Q 261 146 268 191',t,{fish:true})+arrow('M 470 204 Q 371 75 276 193',t,{fish:true})+arrow('M 474 212 Q 510 276 547 248',t,{fish:true})+textSVG(360,65,'RO· 取氢，生成 Br·','label')+textSVG(360,355,'RO· + HBr → ROH + Br·','label');}
+ if(i===2){const p=phase(t,.2,.85),bx=lerp(600,585,p),by=lerp(90,280,p),mx=(480+bx)/2,my=(220+by)/2;return basePropene({pi:1-p,dot:p>.65})+bond(480,220,bx,by,{color:C.new,opacity:p})+atom(bx,by,'Br',{dot:p<.65,color:C.new,target:'radical'})+arrow(`M ${bx+28} ${by-28} Q 675 185 ${mx+5} ${my}`,t,{fish:true})+arrow(`M 407 211 Q 465 120 ${mx-5} ${my}`,t,{fish:true})+arrow('M 402 230 Q 371 292 345 248',t,{fish:true})+textSVG(360,360,p>.65?'留下二级碳自由基；没有正电荷':'Br· 与 π 键中的 1 e⁻ 配对','label');}
+ if(i===3){const p=phase(t,.2,.85),hy=lerp(75,125,p);return basePropene({pi:0,dot:p<.65})+bond(480,220,585,280,{color:C.new})+atom(585,280,'Br',{color:C.new})+bond(330,hy,480,75,{opacity:1-p})+bond(330,220,330,hy,{color:C.new,opacity:p})+atom(330,hy,'H',{r:25,color:C.new})+atom(480,75,'Br',{dot:p>.7,target:'radical'})+arrow('M 354 184 Q 405 175 335 156',t,{fish:true})+arrow('M 402 75 Q 380 140 340 151',t,{fish:true})+arrow('M 406 72 Q 442 21 475 41',t,{fish:true})+textSVG(360,360,p>.7?'1-溴丙烷 + Br·（继续接力）':'碳自由基从另一分子 HBr 取 H','label');}
+ if(i===4){const p=phase(t,.2,.85),x1=lerp(240,300,p),x2=lerp(480,420,p);return bond(x1,205,x2,205,{color:C.new,opacity:p})+atom(x1,205,'Br',{dot:p<.75,target:'radical'})+atom(x2,205,'Br',{dot:p<.75,target:'radical'})+arrow('M 265 180 Q 310 100 356 195',t,{fish:true})+arrow('M 506 180 Q 452 90 366 195',t,{fish:true})+textSVG(360,70,'终止：两个单电子配成一对','label')+textSVG(360,345,p>.7?'生成 Br₂，没有再生自由基':'Br· + ·Br','label');}
+ return `<rect x="55" y="55" width="610" height="130" rx="18" fill="#e7f4f2"/><rect x="55" y="210" width="610" height="135" rx="18" fill="#fcf0df"/>`+textSVG(360,98,'无过氧化物 · 碳正离子路径','label')+textSVG(360,151,'CH₃–CHBr–CH₃','atxt')+textSVG(360,256,'过氧化物引发 · 自由基路径','label')+textSVG(360,311,'CH₃–CH₂–CH₂Br','atxt');
+}
+function surface(){let s=`<g data-target="metal" tabindex="0" role="button" aria-label="金属表面"><rect x="70" y="305" width="580" height="70" rx="15" fill="#d5e4e7" stroke="#a0bbc2"/><rect class="hit" x="70" y="300" width="580" height="78" rx="15"/>`;for(let x=105;x<=620;x+=64)s+=`<circle cx="${x}" cy="315" r="17" fill="#9db7be" stroke="#75949f"/>`;return s+textSVG(360,362,'金属表面 · Ni / Pd / Pt','label')+'</g>'}
+function hydrogenScene(i,t){let cy=110,h1x=300,h2x=390,h1y=220,h2y=220,hh=1,pi=1,b1=0,b2=0,ads=0;
+ if(i===1){cy=lerp(110,180,t);h1x=lerp(300,265,t);h2x=lerp(390,435,t);h1y=h2y=lerp(220,280,t);hh=1-t;ads=t;}
+ if(i>=2){cy=180;h1x=265;h2x=435;h1y=h2y=280;hh=0;ads=1;}
+ if(i===2){const p1=phase(t,.05,.5),p2=phase(t,.5,.95);h1y=lerp(280,245,p1);h2y=lerp(280,245,p2);b1=p1;b2=p2;pi=1-p1;}
+ if(i===3){cy=lerp(180,105,t);h1y=h2y=lerp(245,170,t);b1=b2=1;pi=0;ads=1-t;}
+ let s=surface()+bond(265,cy,265,305,{dash:true,opacity:ads*(1-b1),color:C.muted})+bond(435,cy,435,305,{dash:true,opacity:ads*(1-b2),color:C.muted});
+ s+=bond(h1x,h1y,265,305,{opacity:ads*(1-b1),dash:true,color:C.muted})+bond(h2x,h2y,435,305,{opacity:ads*(1-b2),dash:true,color:C.muted});
+ s+=doubleBond(265,cy,435,cy,pi)+bond(h1x,h1y,h2x,h2y,{opacity:hh});
+ s+=bond(265,cy,h1x,h1y,{color:C.new,opacity:b1})+bond(435,cy,h2x,h2y,{color:C.new,opacity:b2});
+ s+=atom(265,cy,'CH₂',{r:36})+atom(435,cy,'CH₂',{r:36})+atom(h1x,h1y,'H',{r:23,color:C.new})+atom(h2x,h2y,'H',{r:23,color:C.new});
+ if(i===2)s+=textSVG(570,135,'同一侧','label')+`<path d="M 555 215 L 555 160" fill="none" stroke="${C.new}" stroke-width="3" marker-end="url(#pair)"/>`;
+ if(i===3)s+=textSVG(360,45,t>.8?'乙烷离开，表面再用':'两根新的 C–H 键','label');
+ return s;
+}
+function cycloScene(i,t){const p=i===0?0:i===1?phase(t,.1,.9):1;
+ const pts=[[410,80],[265,140],[265,260],[410,320],[lerp(620,555,p),260],[lerp(620,555,p),140]];
+ let s='';const B=(a,b,opts)=>bond(...pts[a],...pts[b],opts);
+ s+=doubleBond(...pts[0],...pts[1],1-p)+B(1,2)+doubleBond(...pts[2],...pts[3],1-p)+doubleBond(...pts[4],...pts[5],1-p);
+ s+=B(0,5,{color:C.new,opacity:p})+B(3,4,{color:C.new,opacity:p});
+ s+=`<g data-target="pi" tabindex="0" role="button" aria-label="产物双键">${bond(280,148,280,252,{color:C.e,opacity:p})}<rect class="hit" x="246" y="173" width="50" height="55"/></g>`;
+ if(i===1){s+=arrow('M 337 105 Q 455 10 492 109',t)+arrow('M 618 198 Q 666 310 492 296',t)+arrow('M 337 294 Q 180 280 277 205',t);}
+ pts.forEach(([x,y],j)=>s+=atom(x,y,[0,3,4,5].includes(j)?'CH₂':'CH',{r:33,target:'carbon'+(j+1)}));
+ if(i===0)s+=textSVG(115,150,'4 π 电子','label')+textSVG(535,65,'2 π 电子','small')+textSVG(360,385,'已摆成 s-cis 构象的共轭二烯 + 烯烃','small');
+ else s+=textSVG(360,385,i===1?'一个协同步骤：两端一起接成环':'环己烯：六元环 + 一份 π 成键','label');
+ return s;
+}
+function oxidativeScene(i,t){let p=i<2?0:i===2?phase(t,.1,.9):1,approach=i===0?0:i===1?t:1;
+ const mx=270,my=200,hx=lerp(lerp(610,510,approach),435,p),y1=lerp(140,95,p),y2=lerp(260,305,p);
+ let s='';[[130,200],[270,70],[270,330],[410,200]].forEach(([x,y])=>{s+=bond(mx,my,x,y,{color:C.muted})+atom(x,y,'L',{r:26,color:'#bdc9cc',target:'ligand'});});
+ s+=bond(hx,y1,hx,y2,{opacity:1-p,color:C.e,dash:i===1&&t>.5});
+ if(i===1)s+=bond(mx,my,hx,y1,{dash:true,opacity:t*.6,color:C.e})+bond(mx,my,hx,y2,{dash:true,opacity:t*.6,color:C.e});
+ s+=bond(mx,my,hx,y1,{color:C.new,opacity:p})+bond(mx,my,hx,y2,{color:C.new,opacity:p});
+ s+=atom(mx,my,'Ir',{r:43,color:'#5586a6',target:'metal'});
+ s+=atom(hx,y1,'H',{r:25,charge:p>.7?'−':'',color:C.new})+atom(hx,y2,'H',{r:25,charge:p>.7?'−':'',color:C.new});
+ if(i===1)s+=arrow(`M ${hx} 197 Q 404 108 315 184`,t)+arrow(`M 314 223 Q 407 291 ${hx-12} 219`,t);
+ s+=textSVG(580,55,p>.7?'氧化态 +3':'氧化态 +1','label')+textSVG(580,365,p>.7?'配位数 6':'配位数 4','label');
+ s+=textSVG(275,390,'连接示意；省略真实空间构型','small');
+ return s;
+}
+function sceneMarkup(id,i,t){const map={start:introScene,electro:electroScene,nucleo:nucleoScene,radical:radicalScene,hydrogen:hydrogenScene,cyclo:cycloScene,oxidative:oxidativeScene};return `<svg viewBox="0 0 720 410" role="img" aria-labelledby="diagramTitle diagramDesc"><title id="diagramTitle">${esc(LESSONS.find(x=>x.id===id).name)}：${esc(LESSONS.find(x=>x.id===id).steps[i].title)}</title><desc id="diagramDesc">${esc(LESSONS.find(x=>x.id===id).steps[i].caption)} 可拖动反应进度，也可使用下方选择题完成相同练习。</desc><defs><marker id="pair" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="${C.e}"/></marker><marker id="fish" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 11 6" fill="none" stroke="${C.e}" stroke-width="2"/></marker></defs>${map[id](i,t)}</svg>`}
+</script><script data-classroom="">const $=id=>document.getElementById(id);
+const STORAGE_KEY='addition-mechanism-classroom-v1';
+const validKeys=new Set(LESSONS.flatMap(l=>l.steps.map((_,i)=>`${l.id}:${i}`)));
+let memory={seen:{},correct:{},last:{lesson:0,step:0},quiz:{first:{},solved:{},reviewed:{}}};
+let storageOK=true;
+try{
+ const stored=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');
+ if(stored&&typeof stored==='object'){
+  for(const k of ['seen','correct'])for(const [id,val] of Object.entries(stored[k]||{}))if(validKeys.has(id)&&(k==='seen'?['audio','read'].includes(val):val===true))memory[k][id]=val;
+  if(stored.last&&Number.isInteger(stored.last.lesson)&&LESSONS[stored.last.lesson]&&Number.isInteger(stored.last.step)&&LESSONS[stored.last.lesson].steps[stored.last.step])memory.last=stored.last;
+  for(const k of ['first','solved','reviewed'])for(const [id,val] of Object.entries(stored.quiz?.[k]||{}))if(/^\d+$/.test(id)&&FINAL_QUIZ[+id]&&(k==='first'?Number.isInteger(val)&&val>=0&&val<FINAL_QUIZ[+id].options.length:val===true))memory.quiz[k][id]=val;
+ }
+}catch{storageOK=false;}
+let li=memory.last.lesson,si=memory.last.step,view='lesson',reaction=0;
+let run=null,runToken=0,rafId=0,watchdog=0,toastTimer=0,autoTimer=0;
+let voices=[],chosenVoice='',quizPos=0,quizMode='main',reviewQueue=[];
+const current=()=>LESSONS[li],step=()=>current().steps[si],key=()=>`${current().id}:${si}`;
+function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(memory));}catch{storageOK=false;}}
+function toast(message){$('toast').textContent=message;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),4500);}
+function isMastered(l){return l.steps.every((s,i)=>memory.seen[`${l.id}:${i}`]&&(!s.task||memory.correct[`${l.id}:${i}`]));}
+function navUpdate(){
+ const count=LESSONS.slice(1).filter(isMastered).length;
+ $('globalProgress').textContent=`已掌握 ${count} / 6 类`;
+ $('sideProgress').style.width=`${count/6*100}%`;
+ $('sideProgressLabel').textContent=count===6?'六类已完成；试试迁移挑战。':`已完成 ${Object.keys(memory.seen).length} / ${validKeys.size} 个片段`;
+ $('nav').innerHTML=LESSONS.map((l,i)=>`<button data-lesson="${i}" class="${view==='lesson'&&i===li?'active':''}"${view==='lesson'&&i===li?' aria-current="step"':''} style="--accent:${l.color}"><span class="nav-icon">${l.icon}</span><span><span class="nav-label">${l.name}</span><span class="nav-tag">${l.tag} · ${l.level}</span></span>${isMastered(l)?'<span class="nav-check" aria-label="已完成">✓</span>':''}</button>`).join('')+`<button data-view="overview" class="${view==='overview'?'active':''}"><span class="nav-icon">≋</span><span class="nav-label">六类对照</span></button><button data-view="quiz" class="${view==='quiz'?'active':''}"><span class="nav-icon">✓</span><span class="nav-label">迁移挑战</span></button>`;
+}
+function setView(v){stopNarration();view=v;$('lessonView').classList.toggle('hidden',v!=='lesson');$('overviewView').classList.toggle('hidden',v!=='overview');$('quizView').classList.toggle('hidden',v!=='quiz');navUpdate();}
+function renderDiagram(t=reaction){reaction=clamp(t);$('scene').innerHTML=sceneMarkup(current().id,si,reaction);$('scrub').value=Math.round(reaction*100);$('scrubValue').textContent=`${Math.round(reaction*100)}%`;$('sceneState').textContent=reaction<.06?'反应前 / 观察':reaction>.94?'反应后 / 观察':'变化中 · 教学慢镜头';}
+function canAdvance(){return (!$('gate').checked||!!memory.seen[key()])&&(!step().task||memory.correct[key()]);}
+function controlsUpdate(){
+ $('prev').disabled=li===0&&si===0;
+ $('next').disabled=!canAdvance();
+ $('next').textContent=si===current().steps.length-1?(li===LESSONS.length-1?'六类对照':'下一类'):'下一步';
+ const heard=memory.seen[key()];
+ $('nextHint').textContent=!heard&&$('gate').checked?'听完后继续；也可在设置中标记已读。':step().task&&!memory.correct[key()]?'先完成理解检查。答错可以再试，不扣分。':heard==='audio'?'已听完。本步可继续。':heard==='read'?'已读完。本步可继续。':'可自由浏览，完成后才计入掌握。';
+ $('stepstrip').innerHTML=current().steps.map((s,i)=>`<button data-step="${i}" class="${i===si?'current':memory.seen[`${current().id}:${i}`]?'done':''}" aria-label="第 ${i+1} 步：${esc(s.title)}" ${i===si?'aria-current="step"':''}>${i+1}${memory.seen[`${current().id}:${i}`]?' ✓':''}</button>`).join('');
+}
+function renderTask(){const s=step(),k=key();if(!s.task){$('task').innerHTML='';$('task').classList.add('hidden');return;}$('task').classList.remove('hidden');
+ $('task').innerHTML=`<div class="task-label">想一想 · 答错也能再试</div><h3>${esc(s.task.q)}</h3><div class="choices">${s.task.options.map((o,i)=>`<button data-answer="${i}" class="${memory.correct[k]&&i===s.task.correct?'correct':''}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="taskFeedback" class="feedback ${memory.correct[k]?'show good':''}" role="status">${memory.correct[k]?esc(s.task.why):''}</div>`;
+}
+function renderLesson(){
+ setView('lesson');document.documentElement.style.setProperty('--accent',current().color);
+ const l=current(),s=step();memory.last={lesson:li,step:si};save();
+ $('eyebrow').innerHTML=`${l.tag}<span>${l.level}</span>`;$('chapterName').textContent=l.name;$('goal').textContent=l.goal;$('headOrbit').textContent=l.icon;
+ $('stageLabel').textContent=`步骤 ${si+1} / ${l.steps.length}`;$('stepTitle').textContent=s.title;
+ $('subtitles').innerHTML=s.lines.map((line,i)=>`<p data-line="${i}">${esc(line)}</p>`).join('');
+ $('diagramNote').textContent=s.caption;$('cue').textContent=s.cue;$('gloss').textContent=s.gloss;$('context').textContent=l.context;$('equation').textContent=l.equation;
+ $('contextLabel').textContent=['hydrogen','radical'].includes(l.id)?'联系实际':'先认清情境';
+ $('speechStatus').textContent=memory.seen[key()]?'本步已完成，可重播':'点击播放开始';
+ renderDiagram(0);renderTask();controlsUpdate();navUpdate();
+}
+function goLesson(index,indexStep=0,focus=false){li=index;si=indexStep;renderLesson();if(focus){$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start',behavior:'smooth'});}}
+function nextStep(){if(!canAdvance())return;if(si<current().steps.length-1){si++;renderLesson();}else if(li<LESSONS.length-1){li++;si=0;renderLesson();}else{showOverview();}if(window.innerWidth<700)$('lessonView').scrollIntoView({block:'start',behavior:'smooth'});}
+function previousStep(){if(si>0)si--;else if(li>0){li--;si=current().steps.length-1;}renderLesson();}
+function chooseAnswer(answer){const s=step();if(!s.task)return;const correct=answer===s.task.correct;
+ if(correct){memory.correct[key()]=true;save();renderTask();controlsUpdate();navUpdate();maybeAutoNext();}
+ else{const box=$('taskFeedback');box.textContent=s.task.wrong;box.className='feedback show';$('task').querySelectorAll('[data-answer]').forEach(b=>{b.classList.toggle('incorrect',+b.dataset.answer===answer);});}
+}
+function markSeen(mode){memory.seen[key()]=mode;save();controlsUpdate();navUpdate();}
+function maybeAutoNext(){clearTimeout(autoTimer);if($('autoNext').checked&&view==='lesson'&&canAdvance()&&!run){autoTimer=setTimeout(()=>{nextStep();if(view==='lesson')startNarration();},1800);}}
+function syncVoiceOptions(){
+ if(!('speechSynthesis' in window)){$('voiceEnabled').checked=false;$('voiceEnabled').disabled=true;$('voiceHelp').textContent='这个浏览器不支持朗读。可以使用同步字幕与动画，或换到支持中文语音的浏览器。';return;}
+ voices=window.speechSynthesis.getVoices().filter(v=>/^zh|^cmn/i.test(v.lang));
+ $('voiceSelect').innerHTML='<option value="">系统中文语音</option>'+voices.map((v,i)=>`<option value="${i}">${esc(v.name)} · ${esc(v.lang)}</option>`).join('');
+ if(chosenVoice){const n=voices.findIndex(v=>v.voiceURI===chosenVoice);if(n>=0)$('voiceSelect').value=String(n);}
+ if(voices.length)$('voiceHelp').textContent='已检测到中文声音。先点击播放；若听不到，检查设备音量或更换中文声音。部分系统声音需要联网。';
+ else $('voiceHelp').textContent='尚未检测到中文声音。点击播放会尝试系统中文语音；若失败将明确切换为字幕播放。也可在 Windows / 手机系统中安装或启用中文语音。';
+}
+function stopNarration(){
+ runToken++;clearTimeout(watchdog);clearTimeout(autoTimer);cancelAnimationFrame(rafId);
+ if('speechSynthesis' in window){window.speechSynthesis.cancel();}
+ run=null;$('play').textContent='播放讲解与动画';$('pause').textContent='暂停';$('pause').disabled=true;
+}
+function highlightLine(i){$('subtitles').querySelectorAll('p').forEach((p,n)=>p.classList.toggle('current',n===i));}
+function startNarration(){
+ stopNarration();if(view!=='lesson')return;
+ const token=runToken,source=$('voiceEnabled').checked&&'speechSynthesis' in window?'speech':'silent';
+ run={token,source,paused:false,line:0,started:false,start:0,elapsed:0,duration:0,pendingEnd:false};
+ $('play').textContent='从头播放';$('pause').disabled=false;renderDiagram(0);narrateLine(0,token);
+}
+function narrateLine(index,token){
+ if(!run||token!==runToken)return;
+ if(index>=step().lines.length){finishNarration();return;}
+ const s=step(),txt=s.say?.[index]||s.lines[index];run.line=index;run.started=false;run.elapsed=0;run.pendingEnd=false;
+ run.duration=Math.max(3200,txt.length/(4.6*Number($('rate').value))*1000);
+ highlightLine(index);$('speechStatus').textContent=run.source==='speech'?`正在讲解 ${index+1}/${s.lines.length}`:`字幕播放 ${index+1}/${s.lines.length}`;
+ const begin=()=>{if(!run||run.token!==token)return;run.started=true;run.start=performance.now();clearTimeout(watchdog);animateNarration(token);};
+ if(run.source==='silent'){begin();return;}
+ const utterance=new SpeechSynthesisUtterance(txt);utterance.lang='zh-CN';utterance.rate=Number($('rate').value);utterance.pitch=1;
+ const selected=$('voiceSelect').value;const voice=selected!==''?voices[+selected]:voices.find(v=>/zh-CN|zh-Hans/i.test(v.lang))||voices[0];
+ if(voice)utterance.voice=voice;
+ utterance.onstart=begin;
+ utterance.onend=()=>{if(!run||token!==runToken)return;clearTimeout(watchdog);cancelAnimationFrame(rafId);if(run.paused){run.pendingEnd=true;return;}renderDiagram((index+1)/s.lines.length);narrateLine(index+1,token);};
+ utterance.onerror=()=>{if(run&&token===runToken)fallbackToText(token);};
+ run.utterance=utterance;
+ watchdog=setTimeout(()=>{if(run&&token===runToken&&!run.started)fallbackToText(token);},6000);
+ try{window.speechSynthesis.speak(utterance);}catch{fallbackToText(token);}
+}
+function fallbackToText(token){
+ if(!run||token!==runToken)return;
+ const index=run.line;runToken++;run.token=runToken;
+ clearTimeout(watchdog);cancelAnimationFrame(rafId);if('speechSynthesis' in window)window.speechSynthesis.cancel();
+ $('voiceEnabled').checked=false;run.source='silent';run.paused=false;$('pause').textContent='暂停';
+ $('voiceSettings').open=true;$('voiceHelp').textContent='中文朗读未成功，已切换为字幕播放。动画与练习可继续；可选择可用中文声音后重新开启语音。';
+ toast('中文朗读未成功，已切换为同步字幕播放。');narrateLine(index,runToken);
+}
+function animateNarration(token){
+ cancelAnimationFrame(rafId);
+ function frame(now){if(!run||token!==runToken||run.paused)return;run.elapsed=now-run.start;
+ const p=clamp(run.elapsed/run.duration),n=step().lines.length;
+ renderDiagram((run.line+p)/n);
+ if(run.source==='silent'&&p>=1){narrateLine(run.line+1,token);return;}
+ // Native speech owns sentence completion; a moving dot is only a teaching cue.
+ if(run.source==='speech'&&run.elapsed>run.duration*2+18000){fallbackToText(token);return;}
+ rafId=requestAnimationFrame(frame);
+ }rafId=requestAnimationFrame(frame);
+}
+function finishNarration(){const mode=run?.source==='speech'?'audio':'read';cancelAnimationFrame(rafId);clearTimeout(watchdog);run=null;renderDiagram(1);$('play').textContent='再听一遍';$('pause').textContent='暂停';$('pause').disabled=true;$('speechStatus').textContent=mode==='audio'?'本步讲解完成':'本步字幕已读完';markSeen(mode);maybeAutoNext();}
+function pauseNarration(){
+ if(!run)return;
+ if(!run.paused){run.paused=true;run.elapsed=run.started?performance.now()-run.start:0;cancelAnimationFrame(rafId);clearTimeout(watchdog);if(run.source==='speech')window.speechSynthesis.pause();$('pause').textContent='继续';$('speechStatus').textContent='已暂停';}
+ else{run.paused=false;run.start=performance.now()-run.elapsed;$('pause').textContent='暂停';$('speechStatus').textContent=run.source==='speech'?'继续讲解':'继续字幕';
+ if(run.pendingEnd){narrateLine(run.line+1,runToken);return;}
+ if(run.source==='speech'){window.speechSynthesis.resume();if(!run.started)watchdog=setTimeout(()=>{if(run&&!run.started)fallbackToText(runToken);},6000);}
+ animateNarration(runToken);}
+}
+function showOverview(){setView('overview');document.documentElement.style.setProperty('--accent','#007f80');
+ const rows=[
+ ['亲电加成','π 键与亲电部分先相互作用','电子对；本例有 C⁺ 中间体','丙烯 + HBr，无过氧化物','electro'],
+ ['亲核加成','亲核试剂向羰基碳提供电子对','电子对；C=O 的 π 电子移到 O','乙醛 + 水，碱催化水合','nucleo'],
+ ['自由基加成','自由基参与，沿链传播','单电子；鱼钩箭头与 ·','丙烯 + HBr，过氧化物引发','radical'],
+ ['催化氢化','加入 H₂；本例借助金属表面','吸附、活化、逐步转移、脱附','乙烯 + H₂，Ni / Pd / Pt','hydrogen'],
+ ['环加成','两个片段连接成环','本例 3 对 π 电子协同重排','Diels–Alder [4+2]','cyclo'],
+ ['氧化加成','金属中心增加连接并被形式氧化','本例 H–H 断开，2 根 M–H 形成','Ir(I) + H₂ 得 Ir(III) 二氢化物','oxidative']
+ ];
+ $('overviewView').innerHTML=`<div class="eyebrow">把线索串起来 <span>对照与复盘</span></div><h1>名字不同，先找变化的主角</h1><p class="overview-intro">不用把六套箭头死记成六张图片。先看电子以什么方式参与，再找反应中心与新旧键。这里比较的是各站所选的典型路径。</p><div class="overview"><p class="mobile-note">表格可向左右滑动。</p><div class="tablewrap"><table><thead><tr><th>名称</th><th>先看什么</th><th>机理线索</th><th>本课示例</th><th>回看</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.slice(0,4).map(c=>`<td>${esc(c)}</td>`).join('')}<td><button data-jump="${r[4]}">看动画</button></td></tr>`).join('')}</tbody></table></div><div class="note-box"><strong>这些名称不是完全互斥的六个类别。</strong><p>亲电、亲核与自由基强调反应方式；催化氢化描述整体转化及条件；环加成强调成环过程；氧化加成可描述金属催化循环中的一个基元步骤。某些均相氢化循环会包含氧化加成。本课的固体表面示意不等同于那种均相路线。</p></div><h3>只差一个条件，为什么产物改变？</h3><p class="overview-intro">丙烯 + HBr：无过氧化物时，本课的主要路径先形成碳正离子，得到 2-溴丙烷；过氧化物引发时，Br· 先加入、再取 H，得到 1-溴丙烷。先判断条件与中间体，再判断产物。</p><div class="toolbar"><button class="primary" data-action="quiz">开始 7 题迁移挑战</button><button data-action="print">打印这张对照表</button></div></div>`;
+}
+function firstScore(){return FINAL_QUIZ.filter((q,i)=>memory.quiz.first[i]===q.answer).length;}
+function quizAllSolved(){return FINAL_QUIZ.every((_,i)=>memory.quiz.solved[i]);}
+function showQuiz(){setView('quiz');document.documentElement.style.setProperty('--accent','#007f80');quizMode='main';if(quizAllSolved()){renderQuizResults();return;}quizPos=FINAL_QUIZ.findIndex((_,i)=>!memory.quiz.solved[i]);renderQuiz();}
+function activeQuestionIndex(){return quizMode==='review'?reviewQueue[quizPos]:quizPos;}
+function renderQuiz(){
+ const index=activeQuestionIndex();if(index==null||!FINAL_QUIZ[index]){renderQuizResults();return;}
+ const q=FINAL_QUIZ[index],done=quizMode==='review'?memory.quiz.reviewed[index]:memory.quiz.solved[index];
+ $('quizView').innerHTML=`<div class="quiz-wrap"><div class="eyebrow">${quizMode==='review'?'错题重练':'迁移挑战'} <span>解释原因，比背名字更重要</span></div><h1>${quizMode==='review'?'把遗漏的因果补上':'换一个问法，你还会吗？'}</h1><p class="quiz-progress">第 ${quizPos+1} / ${quizMode==='review'?reviewQueue.length:FINAL_QUIZ.length} 题 · 答错可重试；首次选择用于自我诊断。</p><div class="quiz-card"><h2>${esc(q.q)}</h2><div class="choices">${q.options.map((o,i)=>`<button data-quiz-answer="${i}" class="${done&&i===q.answer?'correct':''}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="quizFeedback" role="status" class="feedback ${done?'show good':''}">${done?esc(q.why):''}</div><div class="toolbar"><button class="primary" data-action="quizNext" ${done?'':'disabled'}>继续</button><button data-jump="${q.lesson}">回看相关动画</button><button data-action="overview">看六类对照</button></div></div></div>`;
+}
+function chooseQuiz(answer){
+ const index=activeQuestionIndex(),q=FINAL_QUIZ[index];if(!q)return;
+ if(quizMode==='main'&&!Object.hasOwn(memory.quiz.first,index))memory.quiz.first[index]=answer;
+ if(answer===q.answer){if(quizMode==='review')memory.quiz.reviewed[index]=true;else memory.quiz.solved[index]=true;save();renderQuiz();}
+ else{save();const box=$('quizFeedback');box.className='feedback show';box.textContent=`再想一想：${q.why} 现在重新选择。`;$('quizView').querySelector(`[data-quiz-answer="${answer}"]`)?.classList.add('incorrect');}
+}
+function quizNext(){const index=activeQuestionIndex(),done=quizMode==='review'?memory.quiz.reviewed[index]:memory.quiz.solved[index];if(!done)return;quizPos++;const total=quizMode==='review'?reviewQueue.length:FINAL_QUIZ.length;if(quizPos>=total)renderQuizResults();else renderQuiz();}
+function renderQuizResults(){
+ const wrong=FINAL_QUIZ.map((q,i)=>i).filter(i=>Object.hasOwn(memory.quiz.first,i)&&memory.quiz.first[i]!==FINAL_QUIZ[i].answer);
+ const reviewed=wrong.filter(i=>memory.quiz.reviewed[i]).length;
+ $('quizView').innerHTML=`<div class="quiz-wrap"><div class="eyebrow">学习复盘 <span>本地自我诊断</span></div><h1>${quizAllSolved()?'七条因果，已经连起来了':'继续把因果补完整'}</h1><p class="overview-intro">首次正确数帮助你找到薄弱点，重试后完成数显示学习进展。它们分别记录，互不覆盖。</p><div class="result-grid"><div><b>${firstScore()} / 7</b>首次答对</div><div><b>${Object.keys(memory.quiz.solved).length} / 7</b>理解检查已完成</div></div><div class="quiz-card"><h3>${wrong.length?`有 ${wrong.length} 题值得再练一次`:'本轮首次选择全部正确'}</h3><p class="overview-intro">${wrong.length?`已完成针对性重练 ${reviewed} / ${wrong.length} 题。重练不会把首次成绩改成满分。`:'试着不用选项，用自己的话解释：电子从哪里出发，新键为什么形成。'}</p><div class="toolbar">${wrong.length?'<button class="primary" data-action="review">错题重练</button>':''}<button data-action="overview">回到六类对照</button><button data-action="quizRestart">新一轮挑战</button><button data-action="print">打印复盘</button></div></div>${wrong.map(i=>`<div class="review-item"><strong>${esc(FINAL_QUIZ[i].q)}</strong><p>${esc(FINAL_QUIZ[i].why)}</p><button data-jump="${FINAL_QUIZ[i].lesson}">回看相关动画</button> <span class="chip">${memory.quiz.reviewed[i]?'重练完成':'待重练'}</span></div>`).join('')}</div>`;
+}
+function startReview(){reviewQueue=FINAL_QUIZ.map((_,i)=>i).filter(i=>Object.hasOwn(memory.quiz.first,i)&&memory.quiz.first[i]!==FINAL_QUIZ[i].answer);if(!reviewQueue.length)return;quizMode='review';quizPos=0;for(const i of reviewQueue)delete memory.quiz.reviewed[i];save();renderQuiz();}
+function toggleProjector(){document.body.classList.toggle('fullmode');$('leaveFull').classList.toggle('hidden',!document.body.classList.contains('fullmode'));}
+function downloadClassroom(){
+ const clone=document.documentElement.cloneNode(true);clone.querySelector('body').classList.remove('fullmode');
+ clone.querySelectorAll('script:not([data-classroom])').forEach(e=>e.remove());clone.querySelector('#resetDialog')?.removeAttribute('open');
+ clone.querySelector('#toast')?.classList.add('hidden');clone.querySelector('#leaveFull')?.classList.add('hidden');
+ const content='<!doctype html>\n'+clone.outerHTML,blob=new Blob([content],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='六类加成反应_语音交互课堂_V1.0.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
+ toast('已生成单文件课堂。动画与练习可离线运行，语音取决于设备。');
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.lesson!==undefined){goLesson(+b.dataset.lesson);return;}
+ if(b.dataset.view==='overview'){showOverview();return;}
+ if(b.dataset.view==='quiz'){showQuiz();return;}
+ if(b.dataset.step!==undefined){si=+b.dataset.step;renderLesson();return;}
+ if(b.dataset.answer!==undefined){chooseAnswer(+b.dataset.answer);return;}
+ if(b.dataset.quizAnswer!==undefined){chooseQuiz(+b.dataset.quizAnswer);return;}
+ if(b.dataset.jump){goLesson(LESSONS.findIndex(l=>l.id===b.dataset.jump),0,true);return;}
+ const a=b.dataset.action;
+ if(a==='quiz')showQuiz();if(a==='overview')showOverview();if(a==='quizNext')quizNext();if(a==='review')startReview();if(a==='print'){stopNarration();window.print();}
+ if(a==='quizRestart'){memory.quiz={first:{},solved:{},reviewed:{}};save();quizMode='main';quizPos=0;renderQuiz();}
+});
+function chooseDiagram(el){if(!el||view!=='lesson')return;const task=step().task;if(!task?.target){toast('观察图中的电子与连接，再结合右侧旁白。');return;}if(el.dataset.target===task.target){chooseAnswer(task.correct);toast('找对了，继续看变化的原因。');}else{const box=$('taskFeedback');box.textContent=task.wrong;box.className='feedback show';toast('再观察一下，提示已显示在理解检查下方。');}}
+// SVG targets offer the same task as the accessible text options.
+$('scene').addEventListener('click',e=>chooseDiagram(e.target.closest('[data-target]')));
+$('scene').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const target=e.target.closest('[data-target]');if(target){e.preventDefault();chooseDiagram(target);}}});
+$('play').onclick=startNarration;$('replay').onclick=startNarration;$('pause').onclick=pauseNarration;$('next').onclick=nextStep;$('prev').onclick=previousStep;
+$('scrub').addEventListener('input',()=>{stopNarration();renderDiagram(Number($('scrub').value)/100);$('speechStatus').textContent='手动观察中';});
+$('markRead').onclick=()=>{stopNarration();markSeen('read');renderDiagram(1);$('speechStatus').textContent='已标记读完';maybeAutoNext();};
+$('gate').onchange=controlsUpdate;$('autoNext').onchange=()=>{if(!$('autoNext').checked)clearTimeout(autoTimer);};
+$('voiceEnabled').onchange=()=>{stopNarration();$('speechStatus').textContent=$('voiceEnabled').checked?'点击播放开始语音':'已选择同步字幕播放';};
+$('rate').onchange=()=>{if(run){stopNarration();toast('语速已修改，点击播放重新开始本步。');}};
+$('voiceSelect').onchange=()=>{chosenVoice=voices[+$('voiceSelect').value]?.voiceURI||'';stopNarration();};
+$('compareTop').onclick=showOverview;$('projector').onclick=toggleProjector;$('leaveFull').onclick=toggleProjector;$('download').onclick=downloadClassroom;
+$('reset').onclick=()=>$('resetDialog').showModal();$('cancelReset').onclick=()=>$('resetDialog').close();
+$('confirmReset').onclick=()=>{$('resetDialog').close();memory={seen:{},correct:{},last:{lesson:0,step:0},quiz:{first:{},solved:{},reviewed:{}}};save();goLesson(0);toast('本浏览器的学习进度已重置。');};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&run&&!run.paused)pauseNarration();});
+window.addEventListener('pagehide',stopNarration);
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea,button,[data-target],summary,dialog')||view!=='lesson')return;if(e.key==='ArrowRight'){e.preventDefault();nextStep();}if(e.key==='ArrowLeft'){e.preventDefault();previousStep();}if(e.key==='Escape'&&document.body.classList.contains('fullmode'))toggleProjector();});
+if('speechSynthesis' in window)window.speechSynthesis.addEventListener('voiceschanged',syncVoiceOptions);
+renderLesson();syncVoiceOptions();
+if(!storageOK)toast('浏览器未允许保存进度。本次课堂仍可使用。');
+</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+<div data-sites-widget="sites-toolbar" popover="manual"></div></body></html>
